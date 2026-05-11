@@ -1,0 +1,10 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00_Inbox",
+  "attachmentFolderPath": "04_资源与素材",
+  "promptDelete": false,
+  "useMarkdownLinks": false,
+  "useWikiLinks": true,
+  "showUnsupportedFiles": false
+}
