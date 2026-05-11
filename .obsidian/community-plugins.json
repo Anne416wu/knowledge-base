@@ -1,7 +1,13 @@
 [
+  "obsidian-git",
   "dataview",
   "templater-obsidian",
-  "calendar-beta",
-  "table-editor-obsidian",
-  "obsidian-kanban"
+  "quickadd",
+  "obsidian-linter",
+  "periodic-notes",
+  "calendar",
+  "obsidian-excalidraw-plugin",
+  "breadcrumbs",
+  "advanced-tables",
+  "obsidian-commander"
 ]
