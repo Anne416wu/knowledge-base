@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Obsidian workspace state (changes frequently, not meaningful)
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.obsidian/graph.json
+
+# Obsidian cache
+.obsidian/cache
+
+# Plugin data (some plugins generate large files or sensitive info)
+.obsidian/plugins/*/data.json
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
