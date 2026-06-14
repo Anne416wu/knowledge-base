@@ -15,6 +15,9 @@ status: stub
 
 > 框架型产品 · 自学习AI代理框架，三层记忆架构
 
+> [!tip] CLI 入口
+> Hermes Agent 同时提供终端命令 `hermes`，可作为 CLI Agent 直接使用。框架型定位不冲突 — 详见 [[CLI+TUI Agent 选型总览]] 的框架型对比。
+
 ## 核心功能
 
 （待填充）

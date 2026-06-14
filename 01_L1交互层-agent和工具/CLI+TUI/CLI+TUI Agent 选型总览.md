@@ -90,4 +90,4 @@ pi              # 配 MiMo 2.5
 
 ---
 
-> **相关**：[[Claude Code]] | [[Codex CLI]] | [[Gemini CLI]] | [[OpenCode]] | [[Aider]] | [[Pi]] | [[Kilo]] | [[DeepSeek-TUI]] | [[Qwen Code]] | [[终端模拟器选型]]
+> **相关**：[[Claude Code]] | [[Codex CLI]] | [[Gemini CLI]] | [[OpenCode]] | [[Aider]] | [[Pi]] | [[Kilo]] | [[DeepSeek-TUI]] | [[Qwen Code]] | [[终端工具对比与选型]]

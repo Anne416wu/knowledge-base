@@ -71,6 +71,25 @@ npm install -g kilo-code
 
 ---
 
+## 初始化与配置
+
+首次启动后，Kilo 会引导完成配置：
+
+```bash
+# 启动交互式配置
+kilo-code
+
+# 关键配置项（~/.config/kilo-code/config.yaml）
+# - provider: 选择模型提供商（OpenAI / Anthropic / Google 等）
+# - api_key: 对应提供商的 API Key
+# - default_model: 默认使用的模型
+# - orchestrator: 是否启用自动任务分解（默认开启）
+```
+
+**IDE 扩展配置**：在 VS Code / JetBrains 的设置面板中搜索 "Kilo Code"，安装后侧边栏即出现 Kilo 面板，无需额外终端操作。
+
+---
+
 ## 适用场景
 
 - **VS Code / JetBrains 重度用户**：不想离开 IDE
@@ -85,6 +104,15 @@ npm install -g kilo-code
 - **终端原教旨主义者**：Kilo 的终端体验不如 OpenCode
 - **隐私敏感**：有云端同步功能，代码可能经过云端
 - **Neovim / Zed / Emacs 用户**：Kilo 无这些编辑器支持
+
+---
+
+## 限制与注意事项
+
+- **上游依赖**：Kilo CLI 基于 OpenCode 构建，重大架构变更受 OpenCode 路线图约束
+- **功能单向流**：OpenCode 的改进会上游到 Kilo，但 Kilo 的专有功能（如 Orchestrator、团队 SSO）不会回流 OpenCode
+- **订阅模式**：高级功能（团队 SSO、SCIM、审计日志）需 Kilo Pass 或企业订阅，BYOK 仅覆盖基础功能
+- **模型市场锁定**：500+ 模型虽多，但切换仍受 Kilo 内置提供商列表限制，不如 OpenCode 的 ACP 开放
 
 ---
 

@@ -18,3 +18,10 @@
 *.tmp
 *.swp
 *.bak
+
+# Excluded projects (not part of this knowledge base)
+learn-claude-code/
+claude-code-best-practice/
+
+# Playwright MCP
+.playwright-mcp/
