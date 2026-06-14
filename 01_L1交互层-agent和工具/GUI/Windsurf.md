@@ -1,17 +1,18 @@
 ---
+
 title: Windsurf
 tags:
   - 知识库/L1
   - AI工具/GUI
   - AI工具/Windsurf
-aliases:
-  - 快速入门
-  - Windsurf
-date: 2026-04-29
 status: stub
 ---
 
+
 # Windsurf
+
+!!! warning "WIP - 内容完善中"
+    本文档正在编写中，内容可能不完整。
 
 > GUI组 · Cascade代理IDE，上下文连续性最强
 
@@ -34,7 +35,7 @@ status: stub
 | MCP支持 | | | | |
 | 跨文件理解 | | | | |
 
-> 详细对比见 [[L1_产品定位矩阵]]
+> 详细对比见 [L1_产品定位矩阵](../L1_产品定位矩阵.md)
 
 ## 适用场景
 

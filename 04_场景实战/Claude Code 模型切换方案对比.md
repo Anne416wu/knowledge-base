@@ -1,16 +1,14 @@
 ---
+
 title: Claude Code 模型切换方案对比
 tags:
   - 知识库/场景
   - AI工具/实战
   - Claude Code
   - 模型切换
-aliases:
-  - CCR vs cc-switch vs shell 函数
-  - Claude Code 多 backend 切换
-date: 2026-05-04
 status: complete
 ---
+
 
 # Claude Code 模型切换方案对比
 
@@ -138,6 +136,6 @@ provider 与 model 间用**逗号**,provider 必须是 `config.json` 已配置�
 
 ## 相关笔记
 
-- [[选型指南]] — 通用选型参考
-- [[L1_产品定位矩阵]] — L1 产品横向对比
-- [[L2_框架对比总览]] — L2 框架横向对比
+- [选型指南](选型指南.md) — 通用选型参考
+- [L1_产品定位矩阵](../01_L1交互层-agent和工具/L1_产品定位矩阵.md) — L1 产品横向对比
+- [L2_框架对比总览](../02_L2约束层-技能和规范/L2_框架对比总览.md) — L2 框架横向对比

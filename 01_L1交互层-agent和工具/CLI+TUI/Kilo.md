@@ -1,15 +1,13 @@
 ---
+
 title: Kilo Code
 tags:
   - 知识库/L1
   - AI工具/CLI+TUI
   - AI工具/Kilo
-aliases:
-  - Kilo
-  - Kilo Code
-date: 2026-05-11
 status: active
 ---
+
 
 # Kilo Code
 
@@ -118,4 +116,4 @@ kilo-code
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [[OpenCode]] | [[CLI+TUI Agent 选型总览]]
+> **相关**: [OpenCode](OpenCode/OpenCode.md) | [CLI+TUI Agent 选型总览](../CLI+TUI Agent 选型总览.md)

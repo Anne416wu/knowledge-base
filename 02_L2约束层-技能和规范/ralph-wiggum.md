@@ -1,18 +1,15 @@
 ---
+
 title: ralph-wiggum
 tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/ralph-wiggum
-aliases:
-  - ralph-wiggum
-  - ralph
-  - ralph-loop
-date: 2026-04-29
 status: active
 stars: 1.5K+1.6K
 约束类型: 迭代方法论
 ---
+
 
 # ralph-wiggum
 
@@ -201,4 +198,4 @@ Ralph Wiggum 生态存在一个关键分歧：
 > **更新**: 2026-05-02
 > **状态**: active
 > **注意**: 原版 OG Ralph 使用外部 Bash 循环获取 fresh context；官方 `/ralph-loop` 插件使用累积上下文，长运行建议优先使用原版 Bash 循环
-> **相关**: [[L2_框架对比总览]] | [[选型指南]] | [[迭代控制]]
+> **相关**: [L2_框架对比总览](L2_框架对比总览.md) | [选型指南](../04_场景实战/选型指南.md) | [迭代控制](../03_L3原子层/L1交互技能/迭代控制.md)

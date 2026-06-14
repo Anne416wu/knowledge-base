@@ -1,17 +1,18 @@
 ---
+
 title: deer-flow
 tags:
   - 知识库/L1
   - AI工具/框架型
   - AI工具/deer-flow
-aliases:
-  - 快速入门
-  - deer-flow
-date: 2026-04-29
 status: stub
 ---
 
+
 # deer-flow
+
+!!! warning "WIP - 内容完善中"
+    本文档正在编写中，内容可能不完整。
 
 > 框架型产品 · 字节跳动SuperAgent Harness
 
@@ -34,7 +35,7 @@ status: stub
 | 沙箱隔离 | | | | | | |
 | MCP支持 | | | | | | |
 
-> 详细对比见 [[L1_产品定位矩阵]]
+> 详细对比见 [L1_产品定位矩阵](../L1_产品定位矩阵.md)
 
 ## 适用场景
 

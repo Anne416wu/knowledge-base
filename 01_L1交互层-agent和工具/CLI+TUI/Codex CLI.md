@@ -1,15 +1,13 @@
 ---
+
 title: Codex CLI
 tags:
   - 知识库/L1
   - AI工具/CLI+TUI
   - AI工具/Codex-CLI
-aliases:
-  - Codex CLI
-  - OpenAI Codex CLI
-date: 2026-05-11
 status: active
 ---
+
 
 # Codex CLI
 
@@ -120,4 +118,4 @@ codex --approval-mode full-auto "Refactor the database migration scripts"
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [[CLI+TUI Agent 选型总览]] | [[Claude Code]] | [[Gemini CLI]]
+> **相关**: [CLI+TUI Agent 选型总览](../CLI+TUI Agent 选型总览.md) | [Claude Code](Claude Code.md) | [Gemini CLI](Gemini CLI.md)

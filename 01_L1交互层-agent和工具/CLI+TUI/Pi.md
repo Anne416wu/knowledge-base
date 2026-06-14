@@ -1,15 +1,13 @@
 ---
+
 title: Pi
 tags:
   - 知识库/L1
   - AI工具/CLI+TUI
   - AI工具/Pi
-aliases:
-  - Pi Agent
-  - Pi Coding Agent
-date: 2026-05-11
 status: active
 ---
+
 
 # Pi
 
@@ -144,4 +142,4 @@ Pi 通过 `models.json` 或 extensions 添加自定义 provider：
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [[CLI+TUI Agent 选型总览]] | [[OpenCode]] | [[Aider]]
+> **相关**: [CLI+TUI Agent 选型总览](../CLI+TUI Agent 选型总览.md) | [OpenCode](OpenCode/OpenCode.md) | [Aider](Aider.md)

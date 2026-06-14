@@ -1,15 +1,13 @@
 ---
+
 title: Aider
 tags:
   - 知识库/L1
   - AI工具/TUI
   - AI工具/Aider
-aliases:
-  - 快速入门
-  - Aider
-date: 2026-04-29
 status: active
 ---
+
 
 # Aider
 
@@ -55,7 +53,7 @@ aider --model openai/moonshotai/kimi-k2.5
 | LSP 支持 | ❌ | ❌ | ✅ | ❌ |
 | MCP 支持 | ❌（截至 Apr 2026） | ✅ | ✅ | ✅ |
 
-> 详细对比见 [[L1_产品定位矩阵]]
+> 详细对比见 [L1_产品定位矩阵](../L1_产品定位矩阵.md)
 
 ## 适用场景
 

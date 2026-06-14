@@ -1,19 +1,20 @@
 ---
+
 title: OpenCode Memory 方案对比与推荐
 tags:
   - 知识库/L1
   - AI工具/OpenCode
   - 工具配置/Memory
   - 选型分析
-date: 2026-05-11
 status: active
 ---
+
 
 # OpenCode Memory 方案对比与推荐
 
 > OpenCode 默认**无状态**——每次新会话从零开始。本文对比所有可用的跨会话记忆方案，并给出针对性推荐。
 >
-> 关联：[[OpenCode]] | [[oh-my-opencode]]
+> 关联：[OpenCode](OpenCode.md) | [oh-my-opencode](../../oh-my-opencode/oh-my-opencode.md)
 
 ---
 
@@ -266,4 +267,4 @@ OpenCode 会自动加载这两级 `AGENTS.md`。
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [[OpenCode]] | [[oh-my-opencode]] | [[AGENTS.md 最佳实践]]
+> **相关**: [OpenCode](OpenCode.md) | [oh-my-opencode](../../oh-my-opencode/oh-my-opencode.md) | AGENTS.md 最佳实践

@@ -1,18 +1,15 @@
 ---
+
 title: spec-kit
 tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/spec-kit
-aliases:
-  - spec-kit
-  - specify
-  - speckit
-date: 2026-04-29
 status: active
 stars: 90.6K
 约束类型: 规范约束
 ---
+
 
 # spec-kit
 
@@ -186,4 +183,4 @@ Spec Kit **设计上代理无关**，支持 **18+ AI 编码环境**：
 
 > **更新**: 2026-05-02
 > **状态**: active
-> **相关**: [[L2_框架对比总览]] | [[OpenSpec]] | [[选型指南]] | [[规范管理]]
+> **相关**: [L2_框架对比总览](L2_框架对比总览.md) | [OpenSpec](OpenSpec.md) | [选型指南](../04_场景实战/选型指南.md) | [规范管理](../03_L3原子层/L2约束技能/规范管理.md)

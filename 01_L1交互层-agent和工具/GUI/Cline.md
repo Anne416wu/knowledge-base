@@ -1,17 +1,18 @@
 ---
+
 title: Cline
 tags:
   - 知识库/L1
   - AI工具/GUI
   - AI工具/Cline
-aliases:
-  - 快速入门
-  - Cline
-date: 2026-04-29
 status: stub
 ---
 
+
 # Cline
+
+!!! warning "WIP - 内容完善中"
+    本文档正在编写中，内容可能不完整。
 
 > GUI组 · 最受欢迎VS Code AI扩展
 
@@ -34,7 +35,7 @@ status: stub
 | MCP支持 | | | | |
 | 跨文件理解 | | | | |
 
-> 详细对比见 [[L1_产品定位矩阵]]
+> 详细对比见 [L1_产品定位矩阵](../L1_产品定位矩阵.md)
 
 ## 适用场景
 

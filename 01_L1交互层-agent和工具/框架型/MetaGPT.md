@@ -1,17 +1,18 @@
 ---
+
 title: MetaGPT
 tags:
   - 知识库/L1
   - AI工具/框架型
   - AI工具/MetaGPT
-aliases:
-  - 快速入门
-  - MetaGPT
-date: 2026-04-29
 status: stub
 ---
 
+
 # MetaGPT
+
+!!! warning "WIP - 内容完善中"
+    本文档正在编写中，内容可能不完整。
 
 > 框架型产品 · 首个AI软件公司，多代理SOP流程
 
@@ -34,7 +35,7 @@ status: stub
 | 沙箱隔离 | | | | | | |
 | MCP支持 | | | | | | |
 
-> 详细对比见 [[L1_产品定位矩阵]]
+> 详细对比见 [L1_产品定位矩阵](../L1_产品定位矩阵.md)
 
 ## 适用场景
 

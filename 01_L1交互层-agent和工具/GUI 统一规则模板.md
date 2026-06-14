@@ -1,16 +1,13 @@
 ---
+
 title: GUI 统一规则模板
 tags:
   - 知识库/L1
   - AI工具/GUI
   - 配置模板
-aliases:
-  - rules_template
-  - GUI 规则
-  - 统一规则
-date: 2026-05-02
 status: active
 ---
+
 
 # GUI 统一规则模板
 

@@ -1,15 +1,13 @@
 ---
+
 title: Claude Code
 tags:
   - 知识库/L1
   - AI工具/TUI
   - AI工具/Claude-Code
-aliases:
-  - 快速入门
-  - Claude Code
-date: 2026-04-29
 status: active
 ---
+
 
 # Claude Code
 
@@ -175,7 +173,7 @@ Claude Code 的能力分三层：
 | LSP 支持 | ❌ | ❌ | ✅ | ❌ |
 | MCP 支持 | ✅ | ❌（截至 Apr 2026） | ✅ | ✅ |
 
-> 详细对比见 [[L1_产品定位矩阵]]
+> 详细对比见 [L1_产品定位矩阵](../L1_产品定位矩阵.md)
 
 ---
 

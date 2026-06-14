@@ -1,4 +1,5 @@
 ---
+
 title: OMO vs OpenCode+Superpowers 选型思考
 tags:
   - 知识库/L2
@@ -6,9 +7,9 @@ tags:
   - AI工具/OpenCode
   - 选型分析
   - 思考痕迹
-date: 2026-05-11
 status: active
 ---
+
 
 # OMO vs OpenCode+Superpowers 选型思考
 
@@ -178,4 +179,4 @@ status: active
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [[oh-my-opencode]] | [[OpenCode]] | [[superpowers]]
+> **相关**: [oh-my-opencode](oh-my-opencode.md) | [OpenCode](../CLI+TUI/OpenCode/OpenCode.md) | [superpowers](../../02_L2约束层-技能和规范/superpowers.md)

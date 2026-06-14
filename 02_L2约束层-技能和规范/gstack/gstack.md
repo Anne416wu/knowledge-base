@@ -1,16 +1,15 @@
 ---
+
 title: gstack
 tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/gstack
-aliases:
-  - gstack
-date: 2026-04-29
 status: active
 stars: 71K+
 约束类型: 角色约束
 ---
+
 
 # gstack
 
@@ -211,7 +210,7 @@ git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.cl
 | 代码审查 | **✓ Staff Engineer** | ✓ 独立子代理 | ○ 阶段内 | ○ 角色负责 | - | - |
 | 团队模式 | **✓ 自动更新** | - | - | - | - | - |
 
-> 完整对比见 [[L2_框架对比总览]]
+> 完整对比见 [L2_框架对比总览](../L2_框架对比总览.md)
 
 ---
 
@@ -241,4 +240,4 @@ git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.cl
 
 > **更新**: 2026-05-02
 > **状态**: active（已安装）
-> **相关**: [[L2_框架对比总览]] | [[gstack实战]] | [[选型指南]] | [[角色定义]]
+> **相关**: [L2_框架对比总览](../L2_框架对比总览.md) | [gstack实战](gstack实战.md) | [选型指南](../../04_场景实战/选型指南.md) | [角色定义](../../03_L3原子层/L2约束技能/角色定义.md)

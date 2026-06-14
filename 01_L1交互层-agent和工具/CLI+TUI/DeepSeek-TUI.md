@@ -1,15 +1,13 @@
 ---
+
 title: DeepSeek-TUI
 tags:
   - 知识库/L1
   - AI工具/CLI+TUI
   - AI工具/DeepSeek-TUI
-aliases:
-  - DeepSeek-TUI
-  - DeepSeek CLI
-date: 2026-05-11
 status: active
 ---
+
 
 # DeepSeek-TUI
 
@@ -147,4 +145,4 @@ compaction_threshold = 0.8
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [[CLI+TUI Agent 选型总览]] | [[OpenCode]]
+> **相关**: [CLI+TUI Agent 选型总览](../CLI+TUI Agent 选型总览.md) | [OpenCode](OpenCode/OpenCode.md)

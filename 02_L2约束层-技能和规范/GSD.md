@@ -1,17 +1,15 @@
 ---
+
 title: GSD
 tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/GSD
-aliases:
-  - GSD
-  - Get Shit Done
-date: 2026-04-29
 status: active
 stars: 59.2K
 约束类型: 迭代约束
 ---
+
 
 # GSD (Get Shit Done)
 
@@ -233,4 +231,4 @@ Claude Code、OpenCode、Gemini CLI、Kilo、Codex、Copilot、Cursor、Windsurf
 
 > **更新**: 2026-05-02
 > **状态**: active
-> **相关**: [[L2_框架对比总览]] | [[选型指南]] | [[迭代控制]]
+> **相关**: [L2_框架对比总览](L2_框架对比总览.md) | [选型指南](../04_场景实战/选型指南.md) | [迭代控制](../03_L3原子层/L1交互技能/迭代控制.md)

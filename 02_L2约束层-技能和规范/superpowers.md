@@ -1,16 +1,15 @@
 ---
+
 title: superpowers
 tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/superpowers
-aliases:
-  - superpowers
-date: 2026-04-29
 status: active
 stars: 175K
 约束类型: 行为规范
 ---
+
 
 # superpowers
 
@@ -171,7 +170,7 @@ npx skills add obra/superpowers
 | 子代理深度 | **✓ 原生支持** | ✓ 支持 | ○ 有限 | ○ 有限 | - | ✓ 支持 |
 | 代码审查 | **✓ 独立子代理** | ✓ /review | ○ 阶段内 | ○ 角色负责 | - | - |
 
-> 完整对比见 [[L2_框架对比总览]]
+> 完整对比见 [L2_框架对比总览](L2_框架对比总览.md)
 
 ---
 
@@ -193,4 +192,4 @@ npx skills add obra/superpowers
 
 > **更新**: 2026-05-02
 > **状态**: active（已安装，v5.0.7）
-> **相关**: [[L2_框架对比总览]] | [[TDD强制循环]] | [[选型指南]]
+> **相关**: [L2_框架对比总览](L2_框架对比总览.md) | [TDD强制循环](../03_L3原子层/L2约束技能/TDD强制循环.md) | [选型指南](../04_场景实战/选型指南.md)

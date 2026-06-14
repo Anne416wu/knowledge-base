@@ -1,15 +1,13 @@
 ---
+
 title: OpenCode
 tags:
   - 知识库/L1
   - AI工具/终端
   - AI工具/OpenCode
-aliases:
-  - opencode
-  - OpenCode.ai
-date: 2026-05-11
 status: active
 ---
+
 
 # OpenCode
 
@@ -68,7 +66,7 @@ LLM 可在**单次响应中并行发起多个 tool call**（读多个文件、�
 - 并发 web fetch
 
 ### 4. oh-my-opencode Background Tasks（插件）
-安装 oh-my-opencode 后，可通过 `delegate_task` 启动**后台并行 AI agent**，实现真正的多代理协作。详见 [[oh-my-opencode]]。
+安装 oh-my-opencode 后，可通过 `delegate_task` 启动**后台并行 AI agent**，实现真正的多代理协作。详见 [oh-my-opencode](../../oh-my-opencode/oh-my-opencode.md)。
 
 ---
 
@@ -166,4 +164,4 @@ bunx oh-my-opencode install
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [[oh-my-opencode]] | [[终端工具对比与选型]]
+> **相关**: [oh-my-opencode](../../oh-my-opencode/oh-my-opencode.md) | [终端工具对比与选型](../../终端工具对比与选型.md)

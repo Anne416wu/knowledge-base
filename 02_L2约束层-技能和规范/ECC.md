@@ -1,17 +1,15 @@
 ---
+
 title: ECC (Everything Claude Code)
 tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/ECC
-aliases:
-  - ECC
-  - Everything Claude Code
-date: 2026-04-29
 status: active
 stars: 100K+
 约束类型: 跨平台优化
 ---
+
 
 # ECC (Everything Claude Code)
 
@@ -215,4 +213,4 @@ ECC 的核心差异化：**同一套配置在多个工具间一致运行**。
 
 > **更新**: 2026-05-02
 > **状态**: active
-> **相关**: [[L2_框架对比总览]] | [[选型指南]] | [[记忆与上下文]]
+> **相关**: [L2_框架对比总览](L2_框架对比总览.md) | [选型指南](../04_场景实战/选型指南.md) | [记忆与上下文](../03_L3原子层/L1交互技能/记忆与上下文.md)

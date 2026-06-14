@@ -1,4 +1,5 @@
 ---
+
 title: gstack 实战速查与最佳实践
 tags:
   - 知识库/L2
@@ -6,17 +7,14 @@ tags:
   - AI工具/gstack
   - 实战
   - 速查
-aliases:
-  - gstack速查
-  - gstack实战
-date: 2026-04-28
 status: active
 ---
+
 
 # gstack 实战速查与最佳实践
 
 > 纯实操内容：浏览器命令、实战模板、配置进阶、最佳实践与故障排查。
-> 框架全貌与技能索引见 [[gstack]]。
+> 框架全貌与技能索引见 [gstack](gstack.md)。
 
 ---
 
@@ -333,4 +331,4 @@ $B screenshot     # 截图
 
 > **记住**：gstack 的精髓是 **"用 skill 做完整事"**。看到匹配的场景，直接打 `/命令`，不要手工拼凑工具链。
 
-> **相关**：[[gstack]] — 框架全貌、技能索引与横向对比
+> **相关**：[gstack](gstack.md) — 框架全貌、技能索引与横向对比

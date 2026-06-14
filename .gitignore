@@ -25,3 +25,7 @@ claude-code-best-practice/
 
 # Playwright MCP
 .playwright-mcp/
+
+# MkDocs build output and virtualenv
+site/
+.venv/

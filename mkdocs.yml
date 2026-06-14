@@ -1,0 +1,157 @@
+site_name: AI 协作开发知识库
+site_description: "速查手册和参考指南 — 从界面到原子技能的 L1/L2/L3 知识体系"
+site_url: https://anne416wu.github.io/knowledge-base/
+repo_url: https://github.com/Anne416wu/knowledge-base
+repo_name: Anne416wu/knowledge-base
+edit_uri: edit/main/
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: 切换到暗色模式
+    - scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: 切换到亮色模式
+  font:
+    text: Noto Sans SC
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search:
+      lang: zh
+  - tags:
+      tags_file: tags.md
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+exclude_docs: |
+  00_Inbox/
+  99_Templates/
+  .obsidian/
+  .claude/
+  .playwright-mcp/
+  Excalidraw/
+  docs/
+  site/
+  .venv/
+
+nav:
+  - 首页: index.md
+  - 知识体系:
+    - 体系架构: 00-知识体系架构.md
+    - 速查手册: 00_核心地图/AI 编程工具速查手册：从界面到原子技能.md
+    - L3 技能速查表: L3_技能速查表.md
+  - L1 交互层:
+    - 产品定位矩阵: 01_L1交互层-agent和工具/L1_产品定位矩阵.md
+    - CLI+TUI 选型总览: 01_L1交互层-agent和工具/CLI+TUI Agent 选型总览.md
+    - 终端工具对比: 01_L1交互层-agent和工具/终端工具对比与选型.md
+    - GUI 统一规则模板: 01_L1交互层-agent和工具/GUI 统一规则模板.md
+    - Claude Code 使用要点: 01_L1交互层-agent和工具/Claude Code 使用核心要点（从Harness Engineering提取）.md
+    - CLI+TUI:
+      - Claude Code: 01_L1交互层-agent和工具/CLI+TUI/Claude Code.md
+      - Aider: 01_L1交互层-agent和工具/CLI+TUI/Aider.md
+      - Codex CLI: 01_L1交互层-agent和工具/CLI+TUI/Codex CLI.md
+      - DeepSeek-TUI: 01_L1交互层-agent和工具/CLI+TUI/DeepSeek-TUI.md
+      - Gemini CLI: 01_L1交互层-agent和工具/CLI+TUI/Gemini CLI.md
+      - Kilo: 01_L1交互层-agent和工具/CLI+TUI/Kilo.md
+      - Pi: 01_L1交互层-agent和工具/CLI+TUI/Pi.md
+      - Qwen Code: 01_L1交互层-agent和工具/CLI+TUI/Qwen Code.md
+      - OpenCode: 01_L1交互层-agent和工具/CLI+TUI/OpenCode/OpenCode.md
+      - OpenCode Memory 对比: 01_L1交互层-agent和工具/CLI+TUI/OpenCode/OpenCode Memory 方案对比与推荐.md
+    - GUI:
+      - Cursor: 01_L1交互层-agent和工具/GUI/Cursor.md
+      - Cline: 01_L1交互层-agent和工具/GUI/Cline.md
+      - Trae: 01_L1交互层-agent和工具/GUI/Trae.md
+      - Windsurf: 01_L1交互层-agent和工具/GUI/Windsurf.md
+    - 框架型:
+      - Hermes Agent: 01_L1交互层-agent和工具/框架型/Hermes Agent.md
+      - MetaGPT: 01_L1交互层-agent和工具/框架型/MetaGPT.md
+      - OpenHands: 01_L1交互层-agent和工具/框架型/OpenHands.md
+      - CrewAI: 01_L1交互层-agent和工具/框架型/CrewAI.md
+      - Goose: 01_L1交互层-agent和工具/框架型/Goose.md
+      - deer-flow: 01_L1交互层-agent和工具/框架型/deer-flow.md
+    - oh-my-opencode:
+      - 概览: 01_L1交互层-agent和工具/oh-my-opencode/oh-my-opencode.md
+      - OMO vs OpenCode+Superpowers: 01_L1交互层-agent和工具/oh-my-opencode/OMO vs OpenCode+Superpowers 选型思考.md
+  - L2 约束层:
+    - 框架对比总览: 02_L2约束层-技能和规范/L2_框架对比总览.md
+    - SKILLS框架对比: 02_L2约束层-技能和规范/SKILLS框架.md
+    - gstack:
+      - 概览: 02_L2约束层-技能和规范/gstack/gstack.md
+      - 实战: 02_L2约束层-技能和规范/gstack/gstack实战.md
+      - 指南: 02_L2约束层-技能和规范/gstack/gstack-guide.md
+    - superpowers: 02_L2约束层-技能和规范/superpowers.md
+    - ECC: 02_L2约束层-技能和规范/ECC.md
+    - GSD: 02_L2约束层-技能和规范/GSD.md
+    - BMAD-METHOD: 02_L2约束层-技能和规范/BMAD-METHOD.md
+    - spec-kit: 02_L2约束层-技能和规范/spec-kit.md
+    - OpenSpec: 02_L2约束层-技能和规范/OpenSpec.md
+    - plandex: 02_L2约束层-技能和规范/plandex.md
+    - ralph-wiggum: 02_L2约束层-技能和规范/ralph-wiggum.md
+    - Matt Pocock Skills: 02_L2约束层-技能和规范/Matt Pocock Skills.md
+  - L3 原子层:
+    - L1 交互技能:
+      - 自动补全: 03_L3原子层/L1交互技能/自动补全.md
+      - 多文件编辑: 03_L3原子层/L1交互技能/多文件编辑.md
+      - 子代理与并行: 03_L3原子层/L1交互技能/子代理与并行.md
+      - 记忆与上下文: 03_L3原子层/L1交互技能/记忆与上下文.md
+      - Git 集成: 03_L3原子层/L1交互技能/Git集成.md
+      - MCP 与工具连接: 03_L3原子层/L1交互技能/MCP与工具连接.md
+      - 沙箱隔离: 03_L3原子层/L1交互技能/沙箱隔离.md
+      - 迭代控制: 03_L3原子层/L1交互技能/迭代控制.md
+      - 安全约束: 03_L3原子层/L1交互技能/安全约束.md
+    - L2 约束技能:
+      - TDD 强制循环: 03_L3原子层/L2约束技能/TDD强制循环.md
+      - 角色定义: 03_L3原子层/L2约束技能/角色定义.md
+      - 规范管理: 03_L3原子层/L2约束技能/规范管理.md
+      - 多代理编排: 03_L3原子层/L2约束技能/多代理编排.md
+      - 安全约束（执行保护）: 03_L3原子层/L2约束技能/安全约束（执行保护）.md
+  - 场景实战:
+    - 选型指南: 04_场景实战/选型指南.md
+    - 个人开发者效率流: 04_场景实战/个人开发者效率流.md
+    - 小团队规范引入: 04_场景实战/小团队规范引入.md
+    - 遗留代码改造: 04_场景实战/遗留代码改造.md
+    - 长周期研究任务: 04_场景实战/长周期研究任务.md
+    - Claude Code 模型切换方案对比: 04_场景实战/Claude Code 模型切换方案对比.md
+  - 资源:
+    - Obsidian 知识库搭建: 05_资源与素材/Obsidian插件推荐/2026-04-28-Obsidian知识库搭建.md
+    - Obsidian 插件装机量统计: 05_资源与素材/Obsidian插件推荐/Obsidian插件装机量统计.md
+    - learn-claude-code 学习笔记: learn-claude-code学习笔记.md

@@ -1,15 +1,11 @@
 ---
+
 title: AI 协作开发知识库
 tags:
   - 知识库/首页
-aliases:
-  - 知识库首页
-  - Vault Home
-date: 2026-04-29
 status: active
-cssclasses:
-  - homepage
 ---
+
 
 # AI 协作开发知识库
 
@@ -32,7 +28,7 @@ cssclasses:
 └── 99_Templates/       ← 笔记模板
 ```
 
-详见 [[00-知识体系架构]]
+详见 [00-知识体系架构](00-知识体系架构.md)
 
 ---
 
@@ -40,30 +36,30 @@ cssclasses:
 
 ### 核心地图
 
-[[AI 编程工具速查手册：从界面到原子技能]] — L1/L2/L3 三层全景速查
+[AI 编程工具速查手册：从界面到原子技能](00_核心地图/AI 编程工具速查手册：从界面到原子技能.md) — L1/L2/L3 三层全景速查
 
 ### L2 框架速查
 
 | 框架 | 一句话 | 状态 |
 |------|--------|------|
-| [[gstack]] | 虚拟工程团队（23个角色 + 8 Power Tools） | ✅ 已安装 |
-| [[superpowers]] | AI 的纪律教官（强制TDD） | ✅ 已安装 |
-| [[ECC]] | 跨平台性能优化系统（185+ Skills） | ✅ 已安装 |
-| [[GSD]] | 上下文工程师（六阶段对抗衰减） | ❌ 未安装 |
-| [[spec-kit]] | 规格驱动开发（GitHub官方） | ⚠️ 空目录 |
-| [[BMAD-METHOD]] | 完整敏捷AI方法论（21+角色） | ❌ 未安装 |
-| [[OpenSpec]] | 遗留代码规范救生艇 | ❌ 未安装 |
-| [[oh-my-opencode]] | OpenCode 多代理团队增强 | ❌ 未安装 |
-| [[plandex]] | 长任务自动分解执行器 | ❌ 未安装 |
-| [[ralph-wiggum]] | 迭代循环方法论开创者 | ❌ 未安装 |
+| [gstack](02_L2约束层-技能和规范/gstack/gstack.md) | 虚拟工程团队（23个角色 + 8 Power Tools） | ✅ 已安装 |
+| [superpowers](02_L2约束层-技能和规范/superpowers.md) | AI 的纪律教官（强制TDD） | ✅ 已安装 |
+| [ECC](02_L2约束层-技能和规范/ECC.md) | 跨平台性能优化系统（185+ Skills） | ✅ 已安装 |
+| [GSD](02_L2约束层-技能和规范/GSD.md) | 上下文工程师（六阶段对抗衰减） | ❌ 未安装 |
+| [spec-kit](02_L2约束层-技能和规范/spec-kit.md) | 规格驱动开发（GitHub官方） | ⚠️ 空目录 |
+| [BMAD-METHOD](02_L2约束层-技能和规范/BMAD-METHOD.md) | 完整敏捷AI方法论（21+角色） | ❌ 未安装 |
+| [OpenSpec](02_L2约束层-技能和规范/OpenSpec.md) | 遗留代码规范救生艇 | ❌ 未安装 |
+| [oh-my-opencode](01_L1交互层-agent和工具/oh-my-opencode/oh-my-opencode.md) | OpenCode 多代理团队增强 | ❌ 未安装 |
+| [plandex](02_L2约束层-技能和规范/plandex.md) | 长任务自动分解执行器 | ❌ 未安装 |
+| [ralph-wiggum](02_L2约束层-技能和规范/ralph-wiggum.md) | 迭代循环方法论开创者 | ❌ 未安装 |
 
 ### L3 技能矩阵
 
-[[L3_技能速查表]] — 所有原子技能一览
+[L3_技能速查表](L3_技能速查表.md) — 所有原子技能一览
 
 ### 场景选型
 
-[[选型指南]] — 按需求选 L1 + L2 + L3 组合
+[选型指南](04_场景实战/选型指南.md) — 按需求选 L1 + L2 + L3 组合
 
 ---
 

@@ -1,15 +1,13 @@
 ---
+
 title: Qwen Code
 tags:
   - 知识库/L1
   - AI工具/CLI+TUI
   - AI工具/Qwen-Code
-aliases:
-  - Qwen Code
-  - 通义灵码 CLI
-date: 2026-05-11
 status: active
 ---
+
 
 # Qwen Code
 
@@ -106,4 +104,4 @@ qwen "重构这个微服务的错误处理逻辑，统一返回格式" --path ./
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [[CLI+TUI Agent 选型总览]] | [[OpenCode]] | [[DeepSeek-TUI]]
+> **相关**: [CLI+TUI Agent 选型总览](../CLI+TUI Agent 选型总览.md) | [OpenCode](OpenCode/OpenCode.md) | [DeepSeek-TUI](DeepSeek-TUI.md)

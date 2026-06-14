@@ -1,17 +1,15 @@
 ---
+
 title: OpenSpec
 tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/OpenSpec
-aliases:
-  - OpenSpec
-  - opsx
-date: 2026-04-29
 status: active
 stars: 42.6K
 约束类型: 规范约束
 ---
+
 
 # OpenSpec
 
@@ -184,4 +182,4 @@ npx @fission-ai/openspec init
 
 > **更新**: 2026-05-02
 > **状态**: active
-> **相关**: [[L2_框架对比总览]] | [[spec-kit]] | [[选型指南]] | [[规范管理]]
+> **相关**: [L2_框架对比总览](L2_框架对比总览.md) | [spec-kit](spec-kit.md) | [选型指南](../04_场景实战/选型指南.md) | [规范管理](../03_L3原子层/L2约束技能/规范管理.md)

@@ -1,17 +1,15 @@
 ---
+
 title: oh-my-opencode
 tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/oh-my-opencode
-aliases:
-  - omo
-  - oh-my-openagent
-date: 2026-04-29
 status: active
 stars: 32K+
 约束类型: 编排插件
 ---
+
 
 # oh-my-opencode (Oh My OpenAgent)
 
@@ -304,4 +302,4 @@ cd ~/.claude/skills/oh-my-claude
 > **更新**: 2026-05-02
 > **状态**: active
 > **注意**: 原 oh-my-opencode 已 rebranded 为 oh-my-openagent；Claude Code 用户建议使用 oh-my-claude 移植版
-> **相关**: [[L2_框架对比总览]] | [[选型指南]] | [[多代理编排]]
+> **相关**: [L2_框架对比总览](../../02_L2约束层-技能和规范/L2_框架对比总览.md) | [选型指南](../../04_场景实战/选型指南.md) | [多代理编排](../../03_L3原子层/L2约束技能/多代理编排.md)
