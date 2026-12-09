@@ -95,6 +95,7 @@ nav:
       - Ghostty 配置: L0_环境与基础设施/终端与 Shell/Ghostty 配置.md
       - 字体与 CJK 配置: L0_环境与基础设施/终端与 Shell/字体与 CJK 配置.md
       - Rex + Bark: L0_环境与基础设施/终端与 Shell/Rex + Bark.md
+      - zoxide + fzf 目录跳转: L0_环境与基础设施/终端与 Shell/zoxide-fzf-quick-jump.md
   - L1 交互层:
     - 产品定位矩阵: 01_L1交互层-agent和工具/L1_产品定位矩阵.md
     - CLI+TUI 选型总览: 01_L1交互层-agent和工具/CLI+TUI Agent 选型总览.md

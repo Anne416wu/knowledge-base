@@ -24,7 +24,7 @@ tags:
 
 | 分区 | 解决什么问题 | 入口 |
 |---|---|---|
-| 终端与 Shell | 渲染性能、scrollback、字体、Shell 集成、通知链路 | [终端工具对比与选型](终端与 Shell/终端工具对比与选型.md) · [Ghostty 配置](终端与 Shell/Ghostty 配置.md) · [字体与 CJK 配置](终端与 Shell/字体与 CJK 配置.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md) |
+| 终端与 Shell | 渲染性能、scrollback、字体、Shell 集成、通知链路 | [终端工具对比与选型](终端与 Shell/终端工具对比与选型.md) · [Ghostty 配置](终端与 Shell/Ghostty 配置.md) · [字体与 CJK 配置](终端与 Shell/字体与 CJK%20配置.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md) · [zoxide + fzf 目录跳转](终端与 Shell/zoxide-fzf-quick-jump.md) |
 
 > 定时任务与后台自动化已归入实践面：[macOS 定时任务排查](../04_场景实战/调度与后台/macOS%20定时任务排查.md) · [my-cron](../04_场景实战/调度与后台/my-cron.md)。
 
