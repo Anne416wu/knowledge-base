@@ -16,7 +16,7 @@ tags:
 
 > 我在 Mac 上有几个项目目录：工作的 `~/Downloads/work/yhgl`，自己开发的 `~/Downloads/project/pixiu-os` 和 `~/Downloads/project/cloth-minigram-upgrade`。在 bash 里我只会 `cd ../..` 然后手动切根目录，有点麻烦。我能想到的办法是做几个同名命令，有没有更快的方法？
 
-**你的答案**
+**Agent 回答**
 
 没有追问"你机器上装了什么"，直接按需求写了一套：关联数组存路径表 → 循环 `eval` 生成 `yhgl` / `pixiu` / `cloth` 同名函数 → `compdef` 挂补全 → `proj pixiu git status` 支持跳过去再执行命令。
 
@@ -60,7 +60,7 @@ tags:
 
 > 据我所知市面上是有一些这种终端文件夹快速跳转的成熟插件的，我电脑上可能也装了一些，你帮我看看有没有，教教我用法。
 
-**你的答案**
+**Agent 回答**
 
 先扫环境，再谈方案。检查结果：常用的几个跳转工具里，**你已经装了两个但没接线**。
 
@@ -123,7 +123,7 @@ zi: function
 
 > wow zoxide 很好用啊，那你给我写的那一坨可以不用了。
 
-**你的答案**
+**Agent 回答**
 
 删了。`~/.zshrc` 只剩上面 7 行，验证：
 
