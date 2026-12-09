@@ -8,34 +8,23 @@ tags:
 
 # zoxide + fzf 终端目录快速跳转
 
-> 多项目目录间跳转不必自建 `cd` 别名表：zoxide 按访问频率模糊跳，fzf 提供交互兜底，两行配置解决。
+> 两次问答，从"自己写几个 cd 别名"到"用成熟工具，配置只剩 7 行"。
 
-## 背景
+## 第一轮：有没有现成的目录跳转工具？
 
-项目分散在几个互不相邻的根目录：
+**我的问**
 
-- 工作项目：`~/Downloads/work/yhgl`
-- 自研项目：`~/Downloads/project/pixiu-os`
-- 自研项目：`~/Downloads/project/cloth-minigram-upgrade`
+> 我在 Mac 上有几个项目目录：工作的 `~/Downloads/work/yhgl`，自己开发的 `~/Downloads/project/pixiu-os` 和 `~/Downloads/project/cloth-minigram-upgrade`。在 bash 里我只会 `cd ../..` 然后手动切根目录，有点麻烦。我能想到的办法是做几个同名命令，市面上有没有更快的成熟方案？
 
-原始操作是 `cd ../..` 之后按层级重进，或者开多个标签页手动 `cd` 绝对路径。第一反应是"做几个同名命令"（`yhgl`、`pixiu`、`cloth`），于是写了一版：zsh 关联数组存路径表 → 循环 `eval` 生成同名函数 → `compdef` 挂补全 → `proj pixiu git status` 支持跳转后执行命令。
+**你的答案**
 
-这版能跑，但有两个成本：
+有，而且你机器上已经装好了，只是没接线。
 
-1. **维护点重复**：路径表、生成函数、补全三处要对齐；加项目要改表，且函数名是动态生成的，IDE 和 `whence` 不好看。
-2. **踩到 zsh 5.9 的一个解析行为**：`typeset -A M=( … )` 字面量在元素对数为奇数时（如 3 对、5 对）报 `bad set of key/value pairs for associative array`，必须退化成逐条 `M[key]=value` 赋值。同一台机器上 `zsh -f -c 'typeset -A Q=( a=1 )'` 也能复现。
+- `zoxide 0.9.9`（`/opt/homebrew/bin/zoxide`）：按**访问频率**记目录，`z 关键字` 直达
+- `fzf 0.71.0`（`/opt/homebrew/bin/fzf`）：交互式兜底，`Alt-C` 选目录、`Ctrl-T` 选文件、`**<TAB>` 补路径
+- 顺带装着 `sesh`（zoxide + tmux 的会话管理器）、`direnv`、`mise`，与本次跳转无关
 
-而"按项目名跳目录"这件事，成熟工具已经覆盖得更好——它们的排序来自**真实使用频率**，不需要你维护表。所以最终删掉了自建那块，只留 zoxide + fzf。
-
-## 方案
-
-环境：macOS（arm64）、zsh 5.9 + oh-my-zsh、zoxide 0.9.9、fzf 0.71.0，均通过 Homebrew 安装。
-
-```bash
-brew install zoxide fzf   # 已完成，无需重装
-```
-
-`~/.zshrc` 末尾加：
+**配置**：`~/.zshrc` 末尾加 7 行，`exec zsh` 生效。
 
 ```zsh
 # ---- 目录跳转 ----
@@ -47,29 +36,32 @@ eval "$(zoxide init zsh)"
 [[ -r /opt/homebrew/opt/fzf/shell/completion.zsh ]] && source /opt/homebrew/opt/fzf/shell/completion.zsh
 ```
 
-三个可选环境变量，按需加在这段之前：
+**日常只用记两条**：`z 关键字` 直达，`zi` 或 `Alt-C` 说不清路径时兜底。
 
-```zsh
-export _ZO_ECHO=1                                              # 跳转后打印目标路径，防跳错没察觉
-export _ZO_EXCLUDE_DIRS="$HOME:$HOME/Downloads:$HOME/Library/*" # 不记录这些目录
-export _ZO_FZF_OPTS="--height=60% --border"                     # 影响 zi 的 fzf 界面
-```
+zoxide：
 
-**不要启用** oh-my-zsh 自带的 `z` / `autojump` / `fasd` 插件：它们都定义名为 `z` 的命令，会跟 zoxide 抢名字。检查方式：
+| 命令 | 作用 |
+|---|---|
+| `z yhgl` | 跳到分数最高的匹配目录 |
+| `z pix` / `z cloth minigram` | 模糊匹配；多关键字按顺序匹配路径片段 |
+| `z -` | 回上一个目录（等价 `cd -`） |
+| `zi` | fzf 交互挑选 |
+| `zoxide add ~/Downloads/work/yhgl` | 手动登记还没 `cd` 过的目录 |
+| `zoxide query -l` / `-s` | 列出已记录目录 / 带分数 |
+| `zoxide remove <dir>` / `zoxide edit` | 删条目 / 交互式编辑 |
 
-```bash
-grep -n '^plugins=' -A6 ~/.zshrc   # 里面不应出现 z / autojump / fasd
-```
+fzf：
 
-## 验证
+| 快捷键 | 作用 |
+|---|---|
+| `Alt-C` | 从当前目录向下模糊选目录并 `cd` |
+| `Ctrl-R` / `Ctrl-T` | 模糊搜历史命令 / 选文件插入命令行 |
+| `**<TAB>` | 路径参数补全，如 `code **<TAB>`、`cd ../**<TAB>` |
 
-```bash
-zsh -i -c 'whence -w z zi; bindkey | grep -E "fzf-(file|cd|history)-widget"; z pixiu >/dev/null && echo $PWD'
-```
-
-实际输出（本机）：
+**验证**（本机实际输出）：
 
 ```text
+$ zsh -i -c 'whence -w z zi; bindkey | grep -E "fzf-(file|cd|history)-widget"; z pixiu >/dev/null && echo $PWD'
 z: function
 zi: function
 "^R" fzf-history-widget
@@ -78,53 +70,49 @@ zi: function
 /Users/qinxuanwu/Downloads/project/pixiu-os
 ```
 
-`z` 落到的目录正确，三个键位均已绑定。另外确认 `**` 补全生效：
+`**` 补全也已加载：`zsh -i -c 'echo $+functions[_fzf_complete]'` 输出 `1`。
 
-```bash
-zsh -i -c 'echo $+functions[_fzf_complete]'   # 输出 1
+## 第二轮：那手写的别名那套可以不要了吗？
+
+**我的问**
+
+> zoxide 很好用啊，那你之前给我写的那一坨可以不用了吧？
+
+**你的答案**
+
+可以，已经删了。原来那版是：关联数组存路径表 → 循环 `eval` 生成 `yhgl` / `pixiu` / `cloth` 同名函数 → `compdef` 挂补全 → 支持 `proj pixiu git status` 跳转后执行。功能能用，但**不值得留**：
+
+- **维护点重复**：路径表、生成函数、补全三处要对齐，加项目要改表
+- **排序靠猜**：手写表不知道你最近在哪个目录干活，`z 关键字` 用的是真实使用频率
+- **踩坑**：zsh 5.9 的 `typeset -A M=( … )` 在元素对数为奇数时（3 对、5 对）报 `bad set of key/value pairs`，得退化成逐条 `M[k]=v` 赋值
+
+删完 `~/.zshrc` 只剩上面的 7 行，验证：
+
+```text
+$ whence -w proj yhgl pixiu cloth
+proj: none        # 已移除
+yhgl: none        # 已移除
+pixiu: none       # 已移除
+cloth: none       # 已移除
+$ z pixiu
+/Users/qinxuanwu/Downloads/project/pixiu-os   # 跳转照常
 ```
 
-数据库与分数：
+唯一要注意的点：**zoxide 只记你真正 `cd` 过的目录**。刚接入时库里只有几条，用几天自然就有了；想立刻补：
 
 ```bash
-zoxide query -l     # 已记录目录（按分数）
-zoxide query -s     # 带分数
+zoxide add ~/Downloads/work/yhgl
+zoxide add ~/Downloads/project/cloth-minigram-upgrade
 ```
 
-实测刚接入时只有测试留下的 3~4 条，这是正常的——**zoxide 只记录你真正 `cd` 过的目录**，用几天后深层路径会自动出现在候选里。
+## 结论与边界
 
-## 用法速查
-
-zoxide：
-
-| 命令 | 作用 |
-|---|---|
-| `z yhgl` | 跳到分数最高的匹配目录 |
-| `z pix` / `z cloth minigram` | 模糊匹配；多关键字按出现顺序匹配路径片段 |
-| `z -` | 回上一个目录（等价 `cd -`） |
-| `zi` | fzf 交互挑选（依赖 fzf） |
-| `zoxide add ~/Downloads/work/yhgl` | 手动登记一个还没 `cd` 过的目录 |
-| `zoxide remove <dir>` | 删除条目 |
-| `zoxide edit` | 交互式编辑数据库 |
-
-fzf：
-
-| 快捷键 / 语法 | 作用 |
-|---|---|
-| `Alt-C` | 从当前目录向下模糊选目录并 `cd` |
-| `Ctrl-R` | 模糊搜命令历史 |
-| `Ctrl-T` | 模糊选文件，路径插入命令行 |
-| `**<TAB>` | 路径参数补全，如 `code **<TAB>`、`cd ../**<TAB>`、`git diff **<TAB>` |
-
-日常只需记住两条：`z 关键字` 直达，`zi` 或 `Alt-C` 兜底。
-
-## 结论
-
-- **别自建项目别名表**。zoxide 的分数来自真实使用频率，零维护，且天然覆盖 "手动 `cd` 过但没被别名收录" 的深层目录；自建表的唯一收益是固定名字，而 `z 简写` 已经够用。
-- **zoxide 与 fzf 是配套而非二选一**：`z` 解决"我知道目标"的 90%，`zi` / `Alt-C` / `**<TAB>` 解决"说不清路径"的 10%。
-- **加目录不用改配置**：首次 `cd` 进去即登记；脚本里批量补登记用 `zoxide add`。
-- 边界：`z` 只跳**目录**，不跳文件；关键字命中多个同分目录时用 `zi` 选；跨机器不同步数据库（数据库在 `~/.local/share/zoxide/db.zo`）。
-- 自建方案的局限（同样的坑可能出现在其他脚本里）：zsh 5.9 关联数组字面量在奇数元素时解析失败，写脚本时用逐条赋值而不是 `=(…)`。
+- 多项目跳转不要自建别名表：成熟工具零维护，还能命中你没写进表的深层目录
+- zoxide 与 fzf 是配套：`z` 覆盖"知道目标"的多数场景，`zi` / `Alt-C` / `**<TAB>` 覆盖"说不清路径"
+- `z` 只跳**目录**，不跳文件；命中多个同分目录时用 `zi`
+- 数据库在 `~/.local/share/zoxide/db.zo`，跨机器不同步
+- 可选调味：`export _ZO_ECHO=1`（跳转后打印路径）、`_ZO_EXCLUDE_DIRS`（不记录 `$HOME`、`~/Library/*`）、`_ZO_FZF_OPTS`（改 `zi` 界面）
+- 不要启用 oh-my-zsh 自带的 `z` / `autojump` / `fasd` 插件，它们都定义 `z`，会抢名字
 
 ## 关系
 
@@ -132,4 +120,4 @@ fzf：
 - **产品**：zoxide 0.9.9、fzf 0.71.0、zsh 5.9（oh-my-zsh）
 - **依赖**：Homebrew；`zi` 与 `**<TAB>` 依赖 fzf
 - **相关实践**：[终端工具对比与选型](终端工具对比与选型.md)（终端模拟器选型，与本文职责不同）
-- **可选延伸**：`sesh`（zoxide + tmux，按目录建/接会话，需 tmux）；`direnv`（进目录自动加载 `.envrc`）。`mise` 与 SDKMAN 都管 Java 版本，不建议同时启用。
+- **可选延伸**：`sesh`（按目录建/接 tmux 会话，需 tmux）；`direnv`（进目录自动加载 `.envrc`）。`mise` 与 SDKMAN 都管 Java 版本，不建议同时启用。
