@@ -1,3 +1,7 @@
+---
+slug: skills/claude-code-setup/config-guide
+---
+
 # Claude Code + Ghostty 配置总结
 
 > 2026-06-04 配置，2026-06-13 更新 statusLine 优化

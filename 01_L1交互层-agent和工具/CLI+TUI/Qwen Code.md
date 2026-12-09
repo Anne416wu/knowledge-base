@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/qwen
 
 title: Qwen Code
 tags:

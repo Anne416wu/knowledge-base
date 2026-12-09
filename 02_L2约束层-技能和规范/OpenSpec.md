@@ -1,4 +1,5 @@
 ---
+slug: l2/openspec
 
 title: OpenSpec
 tags:

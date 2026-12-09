@@ -1,4 +1,5 @@
 ---
+slug: practice/archive/opencode-worklog
 title: "工作日志自动化（OpenCode 时期实现）"
 tags:
   - 层/P

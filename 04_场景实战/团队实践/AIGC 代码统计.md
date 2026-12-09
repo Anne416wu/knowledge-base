@@ -1,4 +1,5 @@
 ---
+slug: practice/team/aigc-stats
 title: "AIGC 代码统计：团队的 AI 编码渗透率"
 tags:
   - 层/P

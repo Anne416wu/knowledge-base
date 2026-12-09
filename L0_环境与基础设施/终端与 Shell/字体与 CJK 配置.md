@@ -1,4 +1,5 @@
 ---
+slug: l0/terminal/font-cjk
 title: 字体与 CJK 配置
 tags:
   - 层/L0

@@ -1,4 +1,5 @@
 ---
+slug: l2/gstack
 
 title: gstack
 tags:

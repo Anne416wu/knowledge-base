@@ -1,4 +1,5 @@
 ---
+slug: l1/oh-my-opencode
 
 title: oh-my-opencode
 tags:

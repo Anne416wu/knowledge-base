@@ -1,4 +1,5 @@
 ---
+slug: l2/superpowers
 
 title: superpowers
 tags:

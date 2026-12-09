@@ -1,3 +1,7 @@
+---
+slug: l2/gstack/guide
+---
+
 # gstack 完全使用攻略
 
 > 基于 gstack v1.x 整理。gstack 是一个为 Claude Code 设计的开源 AI 构建框架，由 Garry Tan 的产品、创业和工程判断塑造。

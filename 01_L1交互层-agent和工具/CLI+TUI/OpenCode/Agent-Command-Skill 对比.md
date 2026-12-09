@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/opencode/agent-command-skill
 title: "OpenCode 扩展机制对比：Agent、Command 与 Skill 的使用场景"
 tags:
   - 层/L1

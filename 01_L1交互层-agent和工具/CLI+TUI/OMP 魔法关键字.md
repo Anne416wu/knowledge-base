@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/omp-magic
 title: "Oh My Pi 魔法关键字：ultrathink / orchestrate / workflowz"
 tags:
   - 层/L1

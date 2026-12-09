@@ -1,4 +1,5 @@
 ---
+slug: l1/frameworks/metagpt
 
 title: MetaGPT
 tags:

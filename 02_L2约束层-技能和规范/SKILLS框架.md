@@ -1,4 +1,5 @@
 ---
+slug: l2/skills
 
 title: SKILLS 框架对比与选型
 tags:

@@ -1,4 +1,5 @@
 ---
+slug: practice/cuccai/v2
 title: "CUCCAI 编码模型选型与上下文管理多Agent配置推荐"
 tags:
   - 层/P

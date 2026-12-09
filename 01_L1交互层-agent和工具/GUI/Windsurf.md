@@ -1,4 +1,5 @@
 ---
+slug: l1/gui/windsurf
 
 title: Windsurf
 tags:

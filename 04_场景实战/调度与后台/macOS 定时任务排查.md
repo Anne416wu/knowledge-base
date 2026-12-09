@@ -1,4 +1,5 @@
 ---
+slug: practice/scheduling/macos-cron
 title: "macOS 定时任务为什么“不执行”：从 cron 到 launchd 的完整排查"
 tags:
   - 层/P

@@ -1,4 +1,5 @@
 ---
+slug: l1/gui/cursor
 
 title: Cursor
 tags:

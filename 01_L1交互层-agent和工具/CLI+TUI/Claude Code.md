@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/claude-code
 
 title: Claude Code
 tags:

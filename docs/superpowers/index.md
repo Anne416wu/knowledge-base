@@ -1,1 +1,5 @@
+---
+slug: superpowers
+---
+
 # superpowers index

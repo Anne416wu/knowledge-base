@@ -1,4 +1,5 @@
 ---
+slug: practice
 title: 实践索引
 tags:
   - 层/P

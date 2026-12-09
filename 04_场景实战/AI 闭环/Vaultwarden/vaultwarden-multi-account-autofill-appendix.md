@@ -1,4 +1,5 @@
 ---
+slug: practice/vaultwarden/autofill-appendix
 title: "附录：Vaultwarden 多账号自动填充 · 完整会话记录"
 tags:
   - 层/P

@@ -1,4 +1,5 @@
 ---
+slug: l2/ralph-wiggum
 
 title: ralph-wiggum
 tags:

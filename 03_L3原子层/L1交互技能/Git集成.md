@@ -1,4 +1,5 @@
 ---
+slug: l3/interaction/git
 
 title: Git集成
 tags:

@@ -1,4 +1,5 @@
 ---
+slug: l0/terminal/rex-bark
 title: "Rex + OMP 通知实践：电脑交给 Rex，手机交给 Bark"
 tags:
   - 层/L0

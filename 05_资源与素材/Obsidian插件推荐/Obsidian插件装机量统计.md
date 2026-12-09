@@ -1,3 +1,7 @@
+---
+slug: resources/obsidian/plugin-stats
+---
+
 # Obsidian 已安装插件装机量统计
 
 > 数据来源：Obsidian Hub (obsidianhub.org)、Obsidian Stats (obsidianstats.com)、GitHub

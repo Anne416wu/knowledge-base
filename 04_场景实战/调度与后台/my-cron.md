@@ -1,4 +1,5 @@
 ---
+slug: practice/scheduling/my-cron
 title: "my-cron：macOS 定时任务的统一视图与一键操作"
 tags:
   - 层/P

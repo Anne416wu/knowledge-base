@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/opencode
 
 title: OpenCode
 tags:

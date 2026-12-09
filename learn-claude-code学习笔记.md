@@ -1,3 +1,7 @@
+---
+slug: resources/learn-claude-code
+---
+
 # Claude Code 核心能力指南：18 个让你效率翻倍的技巧
 
 > OpenCode + OMO Slim 用户也能对号入座

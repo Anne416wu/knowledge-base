@@ -1,4 +1,5 @@
 ---
+slug: l0/terminal/ghostty
 title: Ghostty 配置
 tags:
   - 层/L0

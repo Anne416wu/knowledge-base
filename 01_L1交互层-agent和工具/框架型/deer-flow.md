@@ -1,4 +1,5 @@
 ---
+slug: l1/frameworks/deer-flow
 
 title: deer-flow
 tags:

@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/codex
 
 title: Codex CLI
 tags:

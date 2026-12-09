@@ -1,4 +1,5 @@
 ---
+slug: skills/writing-issues
 name: writing-issues
 description: Use when a feature branch has been completed and the user needs a structured issue template file for manual post-implementation review. Triggered by requests to create an issues file, review checklist, or post-dev QA notes after a feature branch.
 ---

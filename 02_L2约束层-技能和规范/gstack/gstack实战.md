@@ -1,4 +1,5 @@
 ---
+slug: l2/gstack/practice
 
 title: gstack 实战速查与最佳实践
 tags:

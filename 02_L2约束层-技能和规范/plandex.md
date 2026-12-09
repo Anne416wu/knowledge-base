@@ -1,4 +1,5 @@
 ---
+slug: l2/plandex
 
 title: plandex
 tags:

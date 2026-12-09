@@ -1,4 +1,5 @@
 ---
+slug: l1/overview
 
 title: CLI+TUI Agent 选型总览
 tags:

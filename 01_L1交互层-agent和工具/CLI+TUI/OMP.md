@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/omp
 title: OMP（Oh My Pi）
 tags:
   - 层/L1

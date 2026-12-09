@@ -135,6 +135,8 @@ L3 原子层  →  不可再分的具体技能单元
 
 编辑 markdown → git commit → git push → GitHub Actions 自动部署到 [网站](https://anne416wu.github.io/knowledge-base/)。新增内容后检查 `mkdocs.yml` 的 `nav` 是否需要更新，新增目录需在 `docs/` 下创建符号链接。
 
+**URL 规则**：每个页面 frontmatter 必须有 ASCII `slug`（小写、`a-z0-9/_-`），线上 URL 由 `hooks/url_slugs.py` 按 slug 生成；源文件名可以继续用中文。旧中文 URL 会自动生成 meta-refresh 重定向，不要手工维护映射。
+
 ---
 
 > **最后更新**: 2026-06-14

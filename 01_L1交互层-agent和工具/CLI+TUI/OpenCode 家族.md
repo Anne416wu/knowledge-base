@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/opencode-family
 title: OpenCode 家族
 tags:
   - 层/L1

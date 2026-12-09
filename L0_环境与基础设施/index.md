@@ -1,4 +1,5 @@
 ---
+slug: l0/environment
 title: L0 环境与基础设施
 tags:
   - 层/L0

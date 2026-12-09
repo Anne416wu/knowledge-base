@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/gemini
 
 title: Gemini CLI
 tags:

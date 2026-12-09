@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/claude-code-family
 title: Claude Code 家族
 tags:
   - 层/L1

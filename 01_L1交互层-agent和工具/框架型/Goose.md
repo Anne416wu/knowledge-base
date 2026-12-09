@@ -1,4 +1,5 @@
 ---
+slug: l1/frameworks/goose
 
 title: Goose
 tags:

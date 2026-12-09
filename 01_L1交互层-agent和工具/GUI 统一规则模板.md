@@ -1,4 +1,5 @@
 ---
+slug: l1/gui/rules
 
 title: GUI 统一规则模板
 tags:

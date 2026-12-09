@@ -1,4 +1,5 @@
 ---
+slug: practice/cuccai/v4
 title: "CUCCAI 编码模型测评（续）：从 v2 饱和到 v4「The Sprint」"
 tags:
   - 层/P

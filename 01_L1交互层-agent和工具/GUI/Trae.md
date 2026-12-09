@@ -1,4 +1,5 @@
 ---
+slug: l1/gui/trae
 
 title: Trae
 tags:

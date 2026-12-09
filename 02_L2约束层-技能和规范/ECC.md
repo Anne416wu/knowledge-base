@@ -1,4 +1,5 @@
 ---
+slug: l2/ecc
 
 title: ECC (Everything Claude Code)
 tags:

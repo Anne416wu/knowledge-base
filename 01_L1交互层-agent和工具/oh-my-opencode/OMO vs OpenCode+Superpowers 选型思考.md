@@ -1,4 +1,5 @@
 ---
+slug: l1/oh-my-opencode/omo-vs-superpowers
 
 title: OMO vs OpenCode+Superpowers 选型思考
 tags:

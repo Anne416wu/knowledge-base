@@ -1,4 +1,5 @@
 ---
+slug: skills/claude-code-model-switch
 name: claude-code-model-switch-guide
 description: >
   Claude Code 多模型源快速切换脚本。通过 zsh + jq 只替换 settings.json 的 env 字段，

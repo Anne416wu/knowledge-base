@@ -1,3 +1,7 @@
+---
+slug: skills
+---
+
 # skills-annewqx 工具集
 
 > GitHub: [skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx)

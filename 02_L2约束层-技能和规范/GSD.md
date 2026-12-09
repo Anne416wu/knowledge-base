@@ -1,4 +1,5 @@
 ---
+slug: l2/gsd
 
 title: GSD
 tags:

@@ -1,4 +1,5 @@
 ---
+slug: tags
 title: 标签索引
 tags:
   - 类型/索引

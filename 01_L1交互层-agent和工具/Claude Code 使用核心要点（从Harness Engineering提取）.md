@@ -1,3 +1,7 @@
+---
+slug: l1/claude-code/essentials
+---
+
 # Claude Code 使用核心要点
 
 > 来源：《Claude Code Harness Engineering：从入门到实战》（渔夫 著）

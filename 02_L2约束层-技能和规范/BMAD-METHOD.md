@@ -1,4 +1,5 @@
 ---
+slug: l2/bmad
 
 title: BMAD-METHOD
 tags:

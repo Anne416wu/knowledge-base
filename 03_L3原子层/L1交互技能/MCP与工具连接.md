@@ -1,4 +1,5 @@
 ---
+slug: l3/interaction/mcp
 
 title: MCP与工具连接
 tags:

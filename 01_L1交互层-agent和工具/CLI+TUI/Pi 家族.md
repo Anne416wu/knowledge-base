@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/pi-family
 title: Pi 家族
 tags:
   - 层/L1

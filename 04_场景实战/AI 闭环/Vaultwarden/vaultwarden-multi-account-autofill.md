@@ -1,4 +1,5 @@
 ---
+slug: practice/vaultwarden/autofill
 title: "AI 自己闭环：从提示词看一次“多账号自动填充”的落地"
 tags:
   - 层/P

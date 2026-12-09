@@ -1,4 +1,5 @@
 ---
+slug: skills/claude-code-setup
 name: claude-code-setup-personalized
 description: >
   Claude Code 个性化环境搭建助手。管理 settings.json、statusLine 脚本、

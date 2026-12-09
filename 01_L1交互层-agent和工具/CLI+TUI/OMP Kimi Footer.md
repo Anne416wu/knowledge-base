@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/omp-kimi-footer
 title: "OMP 状态栏扩展：在 Footer 显示 Kimi 剩余配额"
 tags:
   - 层/L1

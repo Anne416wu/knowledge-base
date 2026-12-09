@@ -1,4 +1,5 @@
 ---
+slug: practice/claude-code/model-switch
 
 title: Claude Code 模型切换方案对比
 tags:

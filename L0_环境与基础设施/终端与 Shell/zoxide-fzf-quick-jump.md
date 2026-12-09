@@ -1,4 +1,5 @@
 ---
+slug: l0/terminal/zoxide-fzf
 title: "zoxide + fzf 终端目录快速跳转"
 tags:
   - 层/L0

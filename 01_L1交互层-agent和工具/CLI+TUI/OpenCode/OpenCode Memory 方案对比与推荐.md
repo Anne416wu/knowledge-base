@@ -1,4 +1,5 @@
 ---
+slug: l1/cli-tui/opencode/memory
 
 title: OpenCode Memory 方案对比与推荐
 tags:

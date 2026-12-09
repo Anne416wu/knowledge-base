@@ -1,4 +1,5 @@
 ---
+slug: l2/spec-kit
 
 title: spec-kit
 tags:

@@ -1,4 +1,5 @@
 ---
+slug: l1/frameworks/hermes
 
 title: Hermes Agent
 tags:

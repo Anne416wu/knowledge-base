@@ -1,3 +1,7 @@
+---
+slug: l2/matt-pocock-skills
+---
+
 # Matt Pocock Skills 使用指南
 
 > 来源：[mattpocock/skills](https://github.com/mattpocock/skills)（127k+ stars）

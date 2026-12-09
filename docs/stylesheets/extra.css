@@ -8,3 +8,9 @@
 .md-sidebar--secondary nav.graph > svg {
   display: none;
 }
+
+/* Indent children of top-level navigation sections so "知识地图" reads as a
+   real group instead of a flat list of siblings. */
+.md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav > .md-nav__list {
+  margin-left: 0.6rem;
+}
