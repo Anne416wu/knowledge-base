@@ -131,6 +131,12 @@ L3 原子层  →  不可再分的具体技能单元
 
 ---
 
-> **最后更新**: 2026-05-02
+## 7. 网站发布流程
+
+编辑 markdown → git commit → git push → GitHub Actions 自动部署到 [网站](https://anne416wu.github.io/knowledge-base/)。新增内容后检查 `mkdocs.yml` 的 `nav` 是否需要更新，新增目录需在 `docs/` 下创建符号链接。
+
+---
+
+> **最后更新**: 2026-06-14
 > **当前维护者**: qinxuanwu
 > **管理框架**: gstack + superpowers + ECC

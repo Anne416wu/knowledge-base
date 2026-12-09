@@ -5,7 +5,7 @@ tags:
   - 知识库/L1
   - AI工具/GUI
   - AI工具/Windsurf
-status: stub
+icon: material/progress-pencil
 ---
 
 

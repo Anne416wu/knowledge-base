@@ -1,5 +1,5 @@
 site_name: AI 协作开发知识库
-site_description: "速查手册和参考指南 — 从界面到原子技能的 L1/L2/L3 知识体系"
+site_description: "速查手册和参考指南 — 从环境到原子技能的 L0/L1/L2/L3 + 实践面知识体系"
 site_url: https://anne416wu.github.io/knowledge-base/
 repo_url: https://github.com/Anne416wu/knowledge-base
 repo_name: Anne416wu/knowledge-base
@@ -7,8 +7,15 @@ edit_uri: edit/main/
 
 docs_dir: docs
 
+extra_css:
+  - stylesheets/extra.css
+
+hooks:
+  - hooks/backlinks.py
+
 theme:
   name: material
+  custom_dir: overrides
   language: zh
   palette:
     - scheme: default
@@ -43,6 +50,7 @@ theme:
 plugins:
   - search:
       lang: zh
+  - graph
   - tags:
       tags_file: tags.md
 
@@ -79,12 +87,23 @@ nav:
     - 体系架构: 00-知识体系架构.md
     - 速查手册: 00_核心地图/AI 编程工具速查手册：从界面到原子技能.md
     - L3 技能速查表: L3_技能速查表.md
+    - 标签索引: tags.md
+  - L0 环境:
+    - 总览: L0_环境与基础设施/index.md
+    - 终端与 Shell:
+      - 终端工具对比: L0_环境与基础设施/终端与 Shell/终端工具对比与选型.md
+      - Ghostty 配置: L0_环境与基础设施/终端与 Shell/Ghostty 配置.md
+      - 字体与 CJK 配置: L0_环境与基础设施/终端与 Shell/字体与 CJK 配置.md
+      - Rex + Bark: L0_环境与基础设施/终端与 Shell/Rex + Bark.md
   - L1 交互层:
     - 产品定位矩阵: 01_L1交互层-agent和工具/L1_产品定位矩阵.md
     - CLI+TUI 选型总览: 01_L1交互层-agent和工具/CLI+TUI Agent 选型总览.md
-    - 终端工具对比: 01_L1交互层-agent和工具/终端工具对比与选型.md
     - GUI 统一规则模板: 01_L1交互层-agent和工具/GUI 统一规则模板.md
     - Claude Code 使用要点: 01_L1交互层-agent和工具/Claude Code 使用核心要点（从Harness Engineering提取）.md
+    - 工具家族:
+      - Pi 家族: 01_L1交互层-agent和工具/CLI+TUI/Pi 家族.md
+      - OpenCode 家族: 01_L1交互层-agent和工具/CLI+TUI/OpenCode 家族.md
+      - Claude Code 家族: 01_L1交互层-agent和工具/CLI+TUI/Claude Code 家族.md
     - CLI+TUI:
       - Claude Code: 01_L1交互层-agent和工具/CLI+TUI/Claude Code.md
       - Aider: 01_L1交互层-agent和工具/CLI+TUI/Aider.md
@@ -93,9 +112,15 @@ nav:
       - Gemini CLI: 01_L1交互层-agent和工具/CLI+TUI/Gemini CLI.md
       - Kilo: 01_L1交互层-agent和工具/CLI+TUI/Kilo.md
       - Pi: 01_L1交互层-agent和工具/CLI+TUI/Pi.md
+      - OMP: 01_L1交互层-agent和工具/CLI+TUI/OMP.md
+      - OMP 魔法关键字: 01_L1交互层-agent和工具/CLI+TUI/OMP 魔法关键字.md
+      - OMP Kimi Footer: 01_L1交互层-agent和工具/CLI+TUI/OMP Kimi Footer.md
       - Qwen Code: 01_L1交互层-agent和工具/CLI+TUI/Qwen Code.md
-      - OpenCode: 01_L1交互层-agent和工具/CLI+TUI/OpenCode/OpenCode.md
-      - OpenCode Memory 对比: 01_L1交互层-agent和工具/CLI+TUI/OpenCode/OpenCode Memory 方案对比与推荐.md
+      - OpenCode:
+        - OpenCode: 01_L1交互层-agent和工具/CLI+TUI/OpenCode/OpenCode.md
+        - 开发环境配置: 01_L1交互层-agent和工具/CLI+TUI/OpenCode/开发环境配置.md
+        - Agent-Command-Skill 对比: 01_L1交互层-agent和工具/CLI+TUI/OpenCode/Agent-Command-Skill 对比.md
+        - Memory 对比: 01_L1交互层-agent和工具/CLI+TUI/OpenCode/OpenCode Memory 方案对比与推荐.md
     - GUI:
       - Cursor: 01_L1交互层-agent和工具/GUI/Cursor.md
       - Cline: 01_L1交互层-agent和工具/GUI/Cline.md
@@ -144,14 +169,43 @@ nav:
       - 规范管理: 03_L3原子层/L2约束技能/规范管理.md
       - 多代理编排: 03_L3原子层/L2约束技能/多代理编排.md
       - 安全约束（执行保护）: 03_L3原子层/L2约束技能/安全约束（执行保护）.md
-  - 场景实战:
-    - 选型指南: 04_场景实战/选型指南.md
-    - 个人开发者效率流: 04_场景实战/个人开发者效率流.md
-    - 小团队规范引入: 04_场景实战/小团队规范引入.md
-    - 遗留代码改造: 04_场景实战/遗留代码改造.md
-    - 长周期研究任务: 04_场景实战/长周期研究任务.md
-    - Claude Code 模型切换方案对比: 04_场景实战/Claude Code 模型切换方案对比.md
+  - 实践:
+    - 实践索引: 04_场景实战/index.md
+    - 评测与度量: 04_场景实战/评测与度量.md
+    - Pi-OMP:
+      - 使用经验: 04_场景实战/Pi-OMP/使用经验沉淀.md
+      - 工作日志: 04_场景实战/Pi-OMP/工作日志自动化.md
+    - 调度与后台:
+      - macOS 定时任务排查: 04_场景实战/调度与后台/macOS 定时任务排查.md
+      - my-cron: 04_场景实战/调度与后台/my-cron.md
+    - 评测:
+      - CUCCAI v2: 04_场景实战/评测/CUCCAI 编码模型测评 v2.md
+      - CUCCAI v4: 04_场景实战/评测/CUCCAI 编码模型测评 v4.md
+    - 团队实践:
+      - AIGC 代码统计: 04_场景实战/团队实践/AIGC 代码统计.md
+    - AI 闭环:
+      - Vaultwarden 多账号: 04_场景实战/AI 闭环/Vaultwarden/vaultwarden-multi-account-autofill.md
+      - 完整会话附录: 04_场景实战/AI 闭环/Vaultwarden/vaultwarden-multi-account-autofill-appendix.md
+    - 归档:
+      - OpenCode 工作日志: 04_场景实战/归档/OpenCode 工作日志.md
+    - 场景:
+      - 选型指南: 04_场景实战/选型指南.md
+      - 个人开发者效率流: 04_场景实战/个人开发者效率流.md
+      - 小团队规范引入: 04_场景实战/小团队规范引入.md
+      - 遗留代码改造: 04_场景实战/遗留代码改造.md
+      - 长周期研究任务: 04_场景实战/长周期研究任务.md
+      - Claude Code 模型切换方案对比: 04_场景实战/Claude Code 模型切换方案对比.md
+  - 工具视图:
+    - Pi 家族: 01_L1交互层-agent和工具/CLI+TUI/Pi 家族.md
+    - OpenCode 家族: 01_L1交互层-agent和工具/CLI+TUI/OpenCode 家族.md
+    - Claude Code 家族: 01_L1交互层-agent和工具/CLI+TUI/Claude Code 家族.md
+    - 评测与度量: 04_场景实战/评测与度量.md
   - 资源:
     - Obsidian 知识库搭建: 05_资源与素材/Obsidian插件推荐/2026-04-28-Obsidian知识库搭建.md
     - Obsidian 插件装机量统计: 05_资源与素材/Obsidian插件推荐/Obsidian插件装机量统计.md
     - learn-claude-code 学习笔记: learn-claude-code学习笔记.md
+  - 个人技能:
+    - 总览: skills-annewqx/skills-annewqx-index.md
+    - writing-issues: skills-annewqx/writing-issues/SKILL.md
+    - Claude Code 个性化配置: skills-annewqx/claude-code-setup-personalized/SKILL.md
+    - Claude Code 多模型源快速切换: skills-annewqx/claude-code-model-switch-guide/SKILL.md

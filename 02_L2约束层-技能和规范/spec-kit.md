@@ -5,7 +5,6 @@ tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/spec-kit
-status: active
 stars: 90.6K
 约束类型: 规范约束
 ---

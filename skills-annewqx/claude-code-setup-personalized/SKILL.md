@@ -11,6 +11,8 @@ description: >
 
 # Claude Code 个性化配置
 
+> GitHub: [skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx)
+
 帮助用户管理 Claude Code 的完整配置，包括 settings.json、statusLine 脚本、终端设置。
 
 ## 配置文件位置

@@ -1,0 +1,10 @@
+/* The graph plugin's inline graph is too dense on hub pages.
+   Keep a compact "Connected Pages" entry with its modal button, hide the canvas. */
+.md-sidebar--secondary nav.graph {
+  height: auto !important;
+  margin-top: 0.6rem;
+}
+
+.md-sidebar--secondary nav.graph > svg {
+  display: none;
+}

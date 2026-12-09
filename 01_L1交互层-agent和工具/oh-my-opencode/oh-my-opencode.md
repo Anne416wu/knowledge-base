@@ -5,7 +5,6 @@ tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/oh-my-opencode
-status: active
 stars: 32K+
 约束类型: 编排插件
 ---

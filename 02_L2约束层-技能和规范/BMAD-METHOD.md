@@ -5,7 +5,6 @@ tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/BMAD
-status: active
 stars: 37K+
 约束类型: 角色+流程约束
 ---

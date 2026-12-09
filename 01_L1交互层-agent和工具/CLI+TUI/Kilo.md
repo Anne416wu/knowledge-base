@@ -5,7 +5,6 @@ tags:
   - 知识库/L1
   - AI工具/CLI+TUI
   - AI工具/Kilo
-status: active
 ---
 
 

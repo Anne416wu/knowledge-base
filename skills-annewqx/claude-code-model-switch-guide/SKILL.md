@@ -1,4 +1,17 @@
+---
+name: claude-code-model-switch-guide
+description: >
+  Claude Code 多模型源快速切换脚本。通过 zsh + jq 只替换 settings.json 的 env 字段，
+  保留插件、权限、语言等个人偏好配置。支持 Kimi、MiMo 等供应商，可扩展更多。
+  Use when user says "切换 claude 模型", "use-kimi", "use-mimo",
+  "claude code 多模型", "模型源切换", or invokes /claude-code-model-switch-guide.
+---
+
 # Claude Code 多模型源快速切换方案
+
+> GitHub: [skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx)
+
+> **注意**：这是一个早期的 zsh 脚本方案，功能上可以被 [cc-switch](https://github.com/ahonn/claude-code-switcher) 等专门的 router 工具替代。如果你需要更完善的模型路由、自动检测、统一配置管理，建议直接使用这些工具。本文档保留作为脚本实现参考。
 
 ## 背景
 
@@ -40,7 +53,7 @@ _cc_switch_env() {
   local src=$1 label=$2
   local dst=~/.claude/settings.json
   local tmp
-  tmp=$(mktemp) || { echo "❌ 无法创建临时文件"; return 1; }
+  tmp=$(mktemp) || { echo "无法创建临时文件"; return 1; }
   if jq --slurpfile s "$src" '.env = $s[0].env | del(.model)' "$dst" > "$tmp"; then
     mv "$tmp" "$dst"
     echo "✅ $label — 下次启动 claude 生效；其它配置项全部保留"

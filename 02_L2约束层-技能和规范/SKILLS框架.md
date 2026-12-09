@@ -1,6 +1,16 @@
-我 Agents 开发主力使用 kimi code，平时也用 claude code 和 opencode。
-我电脑上的 skills 库以 `~/.agents` 为准，其他使用它延伸。
-请帮我维护好我的 skills 库，并且及时更新
+---
+
+title: SKILLS 框架对比与选型
+tags:
+  - 知识库/L2
+  - 选型分析
+icon: material/brain
+
+---
+
+# SKILLS 框架对比与选型
+
+> 本文由 AI 生成，仅供参考，建议人工核实关键信息。
 
 我需要区别的几个比较重的技能框架：
 spec-kit superpowers gstack ecc gsd

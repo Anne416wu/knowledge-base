@@ -5,7 +5,7 @@ tags:
   - 知识库/L1
   - AI工具/框架型
   - AI工具/deer-flow
-status: stub
+icon: material/progress-pencil
 ---
 
 

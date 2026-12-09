@@ -5,7 +5,6 @@ tags:
   - 知识库/L2
   - AI工具/框架
   - AI工具/superpowers
-status: active
 stars: 175K
 约束类型: 行为规范
 ---

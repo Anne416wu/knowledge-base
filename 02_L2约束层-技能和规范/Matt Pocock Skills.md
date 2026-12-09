@@ -174,7 +174,7 @@ npx skills@latest add mattpocock/skills/diagnose
 
 ---
 
-### 4. to-issues（拆成垂直切片）
+### 4. to-issues（拆成垂直切片） {#4-to-issues拆成垂直切片}
 
 **输入**：plan、spec 或 PRD。
 

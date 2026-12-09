@@ -5,7 +5,6 @@ tags:
   - 知识库/L1
   - AI工具/终端
   - AI工具/OpenCode
-status: active
 ---
 
 
@@ -164,4 +163,4 @@ bunx oh-my-opencode install
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [oh-my-opencode](../../oh-my-opencode/oh-my-opencode.md) | [终端工具对比与选型](../../终端工具对比与选型.md)
+> **相关**: [oh-my-opencode](../../oh-my-opencode/oh-my-opencode.md) | [终端工具对比与选型](../../../L0_环境与基础设施/终端与 Shell/终端工具对比与选型.md)

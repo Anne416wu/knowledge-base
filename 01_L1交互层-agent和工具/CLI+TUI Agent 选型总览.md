@@ -5,7 +5,6 @@ tags:
   - 知识库/L1
   - AI工具/CLI+TUI
   - 选型分析
-status: active
 ---
 
 
@@ -91,4 +90,4 @@ pi              # 配 MiMo 2.5
 
 ---
 
-> **相关**：[Claude Code](CLI+TUI/Claude Code.md) | [Codex CLI](CLI+TUI/Codex CLI.md) | [Gemini CLI](CLI+TUI/Gemini CLI.md) | [OpenCode](CLI+TUI/OpenCode/OpenCode.md) | [Aider](CLI+TUI/Aider.md) | [Pi](CLI+TUI/Pi.md) | [Kilo](CLI+TUI/Kilo.md) | [DeepSeek-TUI](CLI+TUI/DeepSeek-TUI.md) | [Qwen Code](CLI+TUI/Qwen Code.md) | [终端工具对比与选型](终端工具对比与选型.md)
+> **相关**：[Claude Code](CLI+TUI/Claude Code.md) | [Codex CLI](CLI+TUI/Codex CLI.md) | [Gemini CLI](CLI+TUI/Gemini CLI.md) | [OpenCode](CLI+TUI/OpenCode/OpenCode.md) | [Aider](CLI+TUI/Aider.md) | [Pi](CLI+TUI/Pi.md) | [Kilo](CLI+TUI/Kilo.md) | [DeepSeek-TUI](CLI+TUI/DeepSeek-TUI.md) | [Qwen Code](CLI+TUI/Qwen Code.md) | [终端工具对比与选型](../L0_环境与基础设施/终端与 Shell/终端工具对比与选型.md)

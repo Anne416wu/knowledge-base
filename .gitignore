@@ -26,6 +26,12 @@ claude-code-best-practice/
 # Playwright MCP
 .playwright-mcp/
 
+# Local Claude Code settings (may contain credentials)
+.claude/settings.local.json
+
+# Local font assets (too large for the docs repo)
+JetBrainsMono/
+
 # MkDocs build output and virtualenv
 site/
 .venv/

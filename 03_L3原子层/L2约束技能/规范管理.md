@@ -5,7 +5,7 @@ tags:
   - 知识库/L3
   - AI工具/技能
   - L3/L2约束技能
-status: stub
+icon: material/progress-pencil
 ---
 
 
