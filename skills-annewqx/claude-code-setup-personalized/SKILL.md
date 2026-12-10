@@ -8,6 +8,10 @@ description: >
   Use when user says "配置 claude", "claude 设置", "statusline",
   "settings.json", "claude 配置迁移", "部署 claude",
   or invokes /claude-code-setup-personalized.
+tags:
+  - 类型/Skill分享
+  - 来源/自建
+  - 场景/配置
 ---
 
 # Claude Code 个性化配置

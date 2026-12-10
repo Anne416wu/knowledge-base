@@ -195,15 +195,23 @@ nav:
         - 遗留代码改造: 04_场景实战/遗留代码改造.md
         - 长周期研究任务: 04_场景实战/长周期研究任务.md
         - Claude Code 模型切换方案对比: 04_场景实战/Claude Code 模型切换方案对比.md
+  - Skill 分享:
+    - 总览: skills-annewqx/skills-annewqx-index.md
+    - 自建 Skill:
+      - writing-issues: skills-annewqx/writing-issues/SKILL.md
+      - Git 项目周报: skills-annewqx/git-weekly-report.md
+      - 邮件与汇报撰写: skills-annewqx/email-and-report-writing.md
+      - MkDocs 经验文章发布: skills-annewqx/mkdocs-experience-post.md
+      - Claude Code 个性化配置: skills-annewqx/claude-code-setup-personalized/SKILL.md
+      - Claude Code 多模型源快速切换: skills-annewqx/claude-code-model-switch-guide/SKILL.md
+    - 常用 Skill:
+      - Skill Creator: skills-annewqx/skill-creator.md
+      - 找 Skill: skills-annewqx/find-skills.md
+      - Humanizer-zh: skills-annewqx/humanizer-zh.md
   - 资源与索引:
     - 资源:
       - Obsidian 知识库搭建: 05_资源与素材/Obsidian插件推荐/2026-04-28-Obsidian知识库搭建.md
       - Obsidian 插件装机量统计: 05_资源与素材/Obsidian插件推荐/Obsidian插件装机量统计.md
       - learn-claude-code 学习笔记: learn-claude-code学习笔记.md
-    - 个人技能:
-      - 总览: skills-annewqx/skills-annewqx-index.md
-      - writing-issues: skills-annewqx/writing-issues/SKILL.md
-      - Claude Code 个性化配置: skills-annewqx/claude-code-setup-personalized/SKILL.md
-      - Claude Code 多模型源快速切换: skills-annewqx/claude-code-model-switch-guide/SKILL.md
     - 标签索引: tags.md
     - L3 技能速查表: L3_技能速查表.md

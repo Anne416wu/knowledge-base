@@ -6,6 +6,10 @@ description: >
   保留插件、权限、语言等个人偏好配置。支持 Kimi、MiMo 等供应商，可扩展更多。
   Use when user says "切换 claude 模型", "use-kimi", "use-mimo",
   "claude code 多模型", "模型源切换", or invokes /claude-code-model-switch-guide.
+tags:
+  - 类型/Skill分享
+  - 来源/自建
+  - 场景/配置
 ---
 
 # Claude Code 多模型源快速切换方案

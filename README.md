@@ -67,6 +67,10 @@ tags:
 | [plandex](02_L2约束层-技能和规范/plandex.md) | 长任务自动分解执行器 | ❌ 未安装 |
 | [ralph-wiggum](02_L2约束层-技能和规范/ralph-wiggum.md) | 迭代循环方法论开创者 | ❌ 未安装 |
 
+### Skill 分享
+
+[Skill 分享](skills-annewqx/skills-annewqx-index.md) — 自建与常用 Agent Skills 的用法、触发词和获取方式
+
 ### L3 技能矩阵
 
 [L3_技能速查表](L3_技能速查表.md) — 所有原子技能一览
