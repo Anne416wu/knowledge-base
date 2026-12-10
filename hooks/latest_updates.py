@@ -1,8 +1,8 @@
 """Generate the "最新更新" page from Git history at build time.
 
 The page ``latest.md`` contains a ``<!-- LATEST_UPDATES -->`` placeholder. This
-hook replaces it with a table of the 30 most recently updated content pages,
-ordered by the commit time of each page's last change.
+hook replaces it with a table of the 30 content pages with the newest creation
+time, ordered by the first commit that added each page.
 
 Anchors are resolved through ``os.path.realpath`` because ``docs/`` contains
 symlinks to the vault root; Git only knows the real repository paths.
@@ -24,7 +24,12 @@ _FRONTMATTER_RE = re.compile(r"^---[ \t]*\n(.*?)\n---[ \t]*(?:\n|$)", re.DOTALL)
 _H1_RE = re.compile(r"^#\s+(.+?)\s*$", re.MULTILINE)
 
 _SKIP_SRC_URIS = {"index.md", "tags.md", "latest.md"}
-_SKIP_SRC_PREFIXES = ("99_Templates/", "docs/")
+_SKIP_SRC_PREFIXES = ("99_Templates/", "docs/", "skills-annewqx/")
+_MIGRATION_MARKERS = (
+    "restructured mkdocs",
+    "restructure knowledge base",
+    "flatten single-file",
+)
 
 
 def _page_title(text: str, src_uri: str) -> str:
@@ -61,7 +66,7 @@ def _git_root(start: str) -> str | None:
 
 
 def _commit_index(root: str) -> dict[str, tuple[int, str, str]]:
-    """Map repository-relative path -> latest (timestamp, short sha, subject)."""
+    """Map repository-relative path -> earliest (timestamp, short sha, subject)."""
     command = [
         "git",
         "-c",
@@ -101,10 +106,33 @@ def _commit_index(root: str) -> dict[str, tuple[int, str, str]]:
         for chunk in paths.split("\0"):
             for raw_path in chunk.splitlines():
                 path = raw_path.strip()
-                if not path or path in index:
+                if not path:
                     continue
+                # git log is newest-first: overwriting leaves the first commit
+                # that touched the path, i.e. its creation time.
                 index[path] = (timestamp, sha, subject)
     return index
+
+
+def _frontmatter_created(text: str) -> int | None:
+    """Read an optional explicit creation time from frontmatter."""
+    match = _FRONTMATTER_RE.match(text)
+    if not match:
+        return None
+    for line in match.group(1).splitlines():
+        if not line.startswith(("created:", "createTime:")):
+            continue
+        value = line.split(":", 1)[1].strip().strip("\"'")
+        if not value:
+            return None
+        try:
+            moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+        if moment.tzinfo is None:
+            moment = moment.replace(tzinfo=timezone(timedelta(hours=8)))
+        return int(moment.timestamp())
+    return None
 
 
 def _china_time(timestamp: int) -> str:
@@ -116,7 +144,7 @@ def _china_time(timestamp: int) -> str:
         moment = datetime.fromtimestamp(
             timestamp, timezone(timedelta(hours=8))
         )
-    return moment.strftime("%Y-%m-%d %H:%M")
+    return moment.strftime("%Y-%m-%d")
 
 
 def _escape_cell(value: str) -> str:
@@ -156,12 +184,21 @@ def _build_table(page, config, files) -> str:
 
         try:
             with open(file.abs_src_path, encoding="utf-8", errors="replace") as handle:
-                title = _page_title(handle.read(), src_uri)
+                text = handle.read()
+            title = _page_title(text, src_uri)
+            created = _frontmatter_created(text)
         except OSError:
             title = os.path.splitext(os.path.basename(src_uri))[0]
+            created = None
+
+        subject = record[2]
+        if created is None and any(
+            marker in subject.lower() for marker in _MIGRATION_MARKERS
+        ):
+            continue
 
         url = urljoin(config.site_url or "", file.url)
-        rows.append((record[0], title, url, record[2]))
+        rows.append((created or record[0], title, url, subject))
 
     if not rows:
         return "> 暂无可用的页面更新记录。"
@@ -169,7 +206,7 @@ def _build_table(page, config, files) -> str:
     rows.sort(key=lambda row: row[0], reverse=True)
 
     lines = [
-        "| 日期 | 页面 | 最近提交说明 |",
+        "| 创建日期 | 页面 | 首次提交 |",
         "| --- | --- | --- |",
     ]
     for timestamp, title, url, subject in rows[:MAX_ROWS]:
