@@ -199,4 +199,4 @@ function use-mimo() { _cc_switch_env ~/.claude/settings.mimo.json "MiMo (V2.5-Pr
 
 ## 6. 已知问题
 
-- **复制文字跨行截断**: Claude Code TUI 会在行尾插入真正的 `\n`（hardwrap），导致复制时断行。已知 bug [#64995](https://github.com/anthropics/claude-code/issues/64995)，Workaround: 拉宽终端窗口或使用 `/copy` 命令
+- **复制文字跨行截断**: Claude Code TUI 会在行尾插入真正的 `\n`（hardwrap），导致复制时断行。已知 bug [#64995](https://github.com/anthropics/claude-code/issues/64995){ target="_blank" rel="noopener" }，Workaround: 拉宽终端窗口或使用 `/copy` 命令

@@ -15,6 +15,7 @@ extra_css:
 hooks:
   - hooks/backlinks.py
   - hooks/url_slugs.py
+  - hooks/latest_updates.py
 
 theme:
   name: material
@@ -84,6 +85,7 @@ exclude_docs: |
 
 nav:
   - 首页: index.md
+  - 最新更新: latest.md
   - 知识地图:
     - 知识体系架构: 00-知识体系架构.md
     - AI 编程工具速查手册: 00_核心地图/AI 编程工具速查手册：从界面到原子技能.md
@@ -198,13 +200,13 @@ nav:
   - Skill 分享:
     - 总览: skills-annewqx/skills-annewqx-index.md
     - 自建 Skill:
-      - writing-issues: skills-annewqx/writing-issues/SKILL.md
       - Git 项目周报: skills-annewqx/git-weekly-report.md
       - 邮件与汇报撰写: skills-annewqx/email-and-report-writing.md
       - MkDocs 经验文章发布: skills-annewqx/mkdocs-experience-post.md
       - Claude Code 个性化配置: skills-annewqx/claude-code-setup-personalized/SKILL.md
-      - Claude Code 多模型源快速切换: skills-annewqx/claude-code-model-switch-guide/SKILL.md
     - 常用 Skill:
+      - Pocock Skill 地图: skills-annewqx/pocock-skills.md
+      - writing-issues: skills-annewqx/writing-issues/SKILL.md
       - Skill Creator: skills-annewqx/skill-creator.md
       - 找 Skill: skills-annewqx/find-skills.md
       - Humanizer-zh: skills-annewqx/humanizer-zh.md

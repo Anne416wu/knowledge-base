@@ -60,4 +60,4 @@ Skill Creator 把创建过程拆成可验证的循环：
 
 ## 获取
 
-Claude Code 插件市场里的 `skill-creator@claude-plugins-official`；本机也可以从 `~/.agents/skills/skill-creator/` 读取。官方 Skill 仓库：<https://github.com/anthropics/skills>。
+Claude Code 插件市场里的 `skill-creator@claude-plugins-official`；本机也可以从 `~/.agents/skills/skill-creator/` 读取。官方 Skill 仓库：[anthropics/skills](https://github.com/anthropics/skills){ target="_blank" rel="noopener" }。

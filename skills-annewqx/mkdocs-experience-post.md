@@ -51,4 +51,4 @@ tags:
 
 ## 获取
 
-当前为本地自建 Skill。本文就是它发布流程的一个实例；需要复刻时，可以直接按上面的七步执行，或参考仓库里的 [发布工作流](https://github.com/Anne416wu/knowledge-base/blob/main/.github/workflows/deploy.yml)。
+当前为本地自建 Skill。本文就是它发布流程的一个实例；需要复刻时，可以直接按上面的七步执行，或参考仓库里的 [发布工作流](https://github.com/Anne416wu/knowledge-base/blob/main/.github/workflows/deploy.yml){ target="_blank" rel="noopener" }。

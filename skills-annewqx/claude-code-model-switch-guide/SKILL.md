@@ -7,16 +7,16 @@ description: >
   Use when user says "切换 claude 模型", "use-kimi", "use-mimo",
   "claude code 多模型", "模型源切换", or invokes /claude-code-model-switch-guide.
 tags:
-  - 类型/Skill分享
+  - 类型/指南
   - 来源/自建
   - 场景/配置
 ---
 
 # Claude Code 多模型源快速切换方案
 
-> GitHub: [skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx)
+> GitHub: [skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx){ target="_blank" rel="noopener" }
 
-> **注意**：这是一个早期的 zsh 脚本方案，功能上可以被 [cc-switch](https://github.com/ahonn/claude-code-switcher) 等专门的 router 工具替代。如果你需要更完善的模型路由、自动检测、统一配置管理，建议直接使用这些工具。本文档保留作为脚本实现参考。
+> **注意**：这是一个早期的 zsh 脚本方案，功能上可以被 [cc-switch](https://github.com/ahonn/claude-code-switcher){ target="_blank" rel="noopener" } 等专门的 router 工具替代。如果你需要更完善的模型路由、自动检测、统一配置管理，建议直接使用这些工具。本文档保留作为脚本实现参考。
 
 ## 背景
 

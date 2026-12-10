@@ -4,13 +4,13 @@ name: writing-issues
 description: Use when a feature branch has been completed and the user needs a structured issue template file for manual post-implementation review. Triggered by requests to create an issues file, review checklist, or post-dev QA notes after a feature branch.
 tags:
   - 类型/Skill分享
-  - 来源/自建
+  - 来源/Matt Pocock
   - 场景/工程
 ---
 
 # writing-issues
 
-> GitHub: [skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx)
+> 来源：[Matt Pocock 的 writing-issues](https://github.com/mattpocock/skills){ target="_blank" rel="noopener" }，不是本站自建，本站仅作中文整理与索引。
 
 Create a markdown issue template after a feature branch is complete, so the user can manually record problems found in each module.
 

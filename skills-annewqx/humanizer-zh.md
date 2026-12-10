@@ -62,5 +62,5 @@ AI 生成的文字经常有一些固定毛病：
 
 本机 `~/.agents/skills/Humanizer-zh/`。上游参考：
 
-- <https://github.com/blader/humanizer>
-- <https://github.com/hardikpandya/stop-slop>
+- [blader/humanizer](https://github.com/blader/humanizer){ target="_blank" rel="noopener" }
+- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop){ target="_blank" rel="noopener" }

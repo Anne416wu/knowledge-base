@@ -42,7 +42,7 @@ npx skills find pr review
 npx skills add <owner/repo@skill> -g -y
 ```
 
-浏览入口：<https://skills.sh/>
+浏览入口：[skills.sh](https://skills.sh/){ target="_blank" rel="noopener" }
 
 ## 什么时候别急着装
 
@@ -57,4 +57,4 @@ npx skills add <owner/repo@skill> -g -y
 
 ## 获取
 
-通过 `npx skills` 使用；Skills 市场：<https://skills.sh/>。本机 Skill 目录：`~/.agents/skills/find-skills/`。
+通过 `npx skills` 使用；Skills 市场：[skills.sh](https://skills.sh/){ target="_blank" rel="noopener" }。本机 Skill 目录：`~/.agents/skills/find-skills/`。
