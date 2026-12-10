@@ -68,21 +68,13 @@ Skill 不是插件，也不是常驻服务。它通常是一份 `SKILL.md`：开
 
 <div class="grid cards" markdown>
 
--   **Pocock Skill 地图**
+-   **Matt Pocock Skills**
 
     ---
 
-    Matt Pocock 的整套工程 Skill：从需求拷问、PRD、issue 拆分到 TDD 和调试。
+    20 个工程 Skill 的完整指南：安装、全景图、使用流程和模板。
 
-    [查看地图 →](pocock-skills.md)
-
--   **writing-issues**
-
-    ---
-
-    Pocock 原版：功能完成后按模块生成 issue 模板，逐页验收再交给 Agent 修复。
-
-    [查看用法 →](writing-issues/SKILL.md)
+    [查看指南 →](../02_L2约束层-技能和规范/Matt%20Pocock%20Skills.md)
 
 -   **skill-creator**
 
@@ -116,8 +108,8 @@ Skill 不是插件，也不是常驻服务。它通常是一份 `SKILL.md`：开
 
 | 你要做什么 | 先用 |
 |---|---|
-| 想按 Pocock 的流程做工程 | [Pocock Skill 地图](pocock-skills.md) |
-| 功能开发完，要收集问题 | [writing-issues](writing-issues/SKILL.md) |
+| 想按 Pocock 的流程做工程 | [Matt Pocock Skills](../02_L2约束层-技能和规范/Matt%20Pocock%20Skills.md) |
+| 功能开发完，要写 issue 模板 | [writing-issues](../02_L2约束层-技能和规范/Matt%20Pocock%20Skills.md#writing-issues) |
 | 周会前要交项目周报 | [git-weekly-report](git-weekly-report.md) |
 | 给领导写邮件、汇报、请示 | [email-and-report-writing](email-and-report-writing.md) |
 | 把一次踩坑沉淀成文章 | [mkdocs-experience-post](mkdocs-experience-post.md) |

@@ -33,9 +33,9 @@ npx skills@latest add mattpocock/skills/diagnose
 
 ---
 
-## 19 个技能全景图
+## 20 个技能全景图
 
-### 工程类（10 个）— 核心开发工作流
+### 工程类（11 个）— 核心开发工作流
 
 | 技能 | 一句话 | 触发时机 | 核心输出 |
 |------|--------|---------|---------|
@@ -49,6 +49,7 @@ npx skills@latest add mattpocock/skills/diagnose
 | `prototype` | 可丢弃的原型验证 | 验证逻辑/UI 设计，探索选项 | 终端应用或 UI 变体，回答一个具体问题 |
 | `improve-codebase-architecture` | 架构深化分析 | 代码腐化、找重构机会 | 包含 before/after 图示的 HTML 报告 |
 | `zoom-out` | 向上抽象理解代码 | 不熟悉某段代码 | 模块和调用者的全景地图 |
+| `writing-issues` | 功能完成后生成问题模板 | 开发后人工复盘、QA 记录 | 按文件/组件分段的问题清单 |
 
 ### 效率类（5 个）— 通用工具
 
@@ -346,6 +347,22 @@ RED→GREEN: test3 → impl3
 **作用**：让代理向上提升一层抽象，提供所有相关模块和调用者的地图，使用项目领域词汇。
 
 **纯提示词技能**，无复杂流程。直接告诉代理："我不熟悉这个代码区域，请给出一个更高层的视角。"
+
+---
+
+### 11. writing-issues（开发后复盘） {#writing-issues}
+
+**触发**：功能分支完成，需要人工逐模块记录问题。
+
+**输出**：Markdown 问题模板。优先放到 `docs/superpowers/issue/`，没有则放 `docs/issues/`；文件名 `YYYY-MM-DD-HHMM-<branch>-issues.md`。
+
+**结构**：
+- 一级标题是分支名
+- 每个文件/组件一个 `## 功能-文件/组件名`
+- 标题下留两行空白，现场填写问题
+- 不预填 bullet、checkbox 或占位说明
+
+**来源**：[mattpocock/skills · writing-issues](https://github.com/mattpocock/skills){ target="_blank" rel="noopener" }
 
 ---
 

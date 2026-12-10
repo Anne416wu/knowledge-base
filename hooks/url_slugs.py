@@ -24,6 +24,12 @@ _SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9/_-]*$")
 _redirects: dict[str, str] = {}
 _page_destinations: set[str] = set()
 
+# Pages removed when their content moved into the Matt Pocock guide.
+_LEGACY_REDIRECTS = {
+    "skills/pocock-skills/index.html": "l2/matt-pocock-skills/",
+    "skills/writing-issues/index.html": "l2/matt-pocock-skills/",
+}
+
 
 def _frontmatter_slug(path: str) -> str | None:
     with open(path, encoding="utf-8-sig") as handle:
@@ -100,6 +106,7 @@ def on_files(files, config):
         file.abs_dest_path = os.path.normpath(os.path.join(file.dest_dir, new_dest))
 
     _redirects = redirects
+    _redirects.update(_LEGACY_REDIRECTS)
     _page_destinations = set(destinations)
 
 

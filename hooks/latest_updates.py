@@ -23,8 +23,8 @@ MAX_ROWS = 30
 _FRONTMATTER_RE = re.compile(r"^---[ \t]*\n(.*?)\n---[ \t]*(?:\n|$)", re.DOTALL)
 _H1_RE = re.compile(r"^#\s+(.+?)\s*$", re.MULTILINE)
 
-_SKIP_SRC_URIS = {"index.md", "tags.md", "latest.md"}
-_SKIP_SRC_PREFIXES = ("99_Templates/", "docs/", "skills-annewqx/")
+_SKIP_SRC_URIS = {"index.md", "tags.md", "latest.md", "skills-annewqx/skills-annewqx-index.md"}
+_SKIP_SRC_PREFIXES = ("99_Templates/", "docs/")
 _MIGRATION_MARKERS = (
     "restructured mkdocs",
     "restructure knowledge base",
