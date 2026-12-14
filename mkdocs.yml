@@ -176,6 +176,7 @@ nav:
       - 评测与度量: 04_场景实战/评测与度量.md
       - Pi-OMP:
         - 使用经验: 04_场景实战/Pi-OMP/使用经验沉淀.md
+        - Agent 项目经理模式: 04_场景实战/Pi-OMP/pm-subagent-orchestration.md
         - 工作日志: 04_场景实战/Pi-OMP/工作日志自动化.md
       - 调度与后台:
         - macOS 定时任务排查: 04_场景实战/调度与后台/macOS 定时任务排查.md

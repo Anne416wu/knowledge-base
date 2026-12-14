@@ -17,6 +17,7 @@ tags:
 | 页面 | 类型 | 说明 |
 |---|---|---|
 | [使用经验沉淀](Pi-OMP/使用经验沉淀.md) | 实践 | subagent、memory、advisor、状态栏的长期踩坑与配置 |
+| [Agent 项目经理模式](Pi-OMP/pm-subagent-orchestration.md) | 实践 | 个人项目从「事事请示」到「授权主 Agent 当项目经理」，含拆单 SOP 与 OMP 配置核查 |
 | [工作日志自动化](Pi-OMP/工作日志自动化.md) | 自动化 | OMP 会话标题 → launchd → 飞书日报 |
 
 ### 调度与自动化
