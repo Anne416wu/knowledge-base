@@ -32,7 +32,7 @@ Pi（极简内核）
 | [OMP 魔法关键字](OMP%20魔法关键字.md) | 机制 | ultrathink / orchestrate / workflowz 的触发与选型 |
 | [OMP Kimi Footer](OMP%20Kimi%20Footer.md) | 配置 | 在状态栏显示 Kimi Code 剩余配额 |
 | [使用经验沉淀](../../04_场景实战/工具/OMP/使用经验沉淀.md) | 实践 | subagent、memory、advisor、状态栏的长期踩坑 |
-| [工作日志自动化](../../04_场景实战/自动化/工作日志自动化.md) | 实践 | 会话标题 → launchd → 飞书日报 |
+| [工作日志自动汇总](../../04_场景实战/案例/工作日志自动汇总.md) | 实践 | 会话标题 → launchd → 飞书日报 |
 | [Rex + Bark](../../L0_环境与基础设施/终端与 Shell/Rex%20+%20Bark.md) | L0 集成 | 电脑端 Rex、手机端 Bark 的通知分工 |
 
 ## 怎么读

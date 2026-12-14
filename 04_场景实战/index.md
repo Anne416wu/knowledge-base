@@ -38,20 +38,14 @@ tags:
 |---|---|---|
 | [macOS 定时任务排查](自动化/macOS%20定时任务排查.md) | 排查 | 从 cron 到 launchd 的完整排查路径 |
 | [my-cron](自动化/my-cron.md) | 工具 | launchd 与 crontab 的统一视图与一键操作 |
-| [工作日志自动化](自动化/工作日志自动化.md) | 自动化 | OMP 会话标题 → launchd → 飞书日报 |
 
 ## 案例
 
 | 页面 | 类型 | 说明 |
 |---|---|---|
+| [工作日志自动汇总](案例/工作日志自动汇总.md) | 案例 | 会话标题 → launchd → 飞书日报，一类重复工作整体交给 Agent |
 | [Vaultwarden 多账号自动填充](案例/Vaultwarden/vaultwarden-multi-account-autofill.md) | 案例 | 从自然语言约束到浏览器可用的完整闭环 |
 | [完整会话附录](案例/Vaultwarden/vaultwarden-multi-account-autofill-appendix.md) | 附录 | 脱敏的对话与工具链路 |
-
-## 归档
-
-| 页面 | 类型 | 说明 |
-|---|---|---|
-| [OpenCode 工作日志](归档/OpenCode%20工作日志.md) | 归档 | 已被 OMP 版取代的历史实现 |
 
 ## 关系
 

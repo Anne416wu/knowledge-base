@@ -186,12 +186,10 @@ nav:
       - 自动化:
         - macOS 定时任务排查: 04_场景实战/自动化/macOS 定时任务排查.md
         - my-cron: 04_场景实战/自动化/my-cron.md
-        - 工作日志自动化: 04_场景实战/自动化/工作日志自动化.md
       - 案例:
+        - 工作日志自动汇总: 04_场景实战/案例/工作日志自动汇总.md
         - Vaultwarden 多账号: 04_场景实战/案例/Vaultwarden/vaultwarden-multi-account-autofill.md
         - 完整会话附录: 04_场景实战/案例/Vaultwarden/vaultwarden-multi-account-autofill-appendix.md
-      - 归档:
-        - OpenCode 工作日志: 04_场景实战/归档/OpenCode 工作日志.md
   - Skill 分享:
     - 总览: skills-annewqx/skills-annewqx-index.md
     - 自建 Skill:
