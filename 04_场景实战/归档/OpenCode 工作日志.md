@@ -326,6 +326,6 @@ JSONL ──→ 阶段1: 渲染 + wiki 写入 ───────────�
 
 ## 关系
 
-- **替代**：[工作日志自动化](../Pi-OMP/工作日志自动化.md)
+- **替代**：[工作日志自动化](../自动化/工作日志自动化.md)
 - **基础**：[OpenCode](../../01_L1交互层-agent和工具/CLI+TUI/OpenCode/OpenCode.md)
 - **家族**：[OpenCode 家族](../../01_L1交互层-agent和工具/CLI+TUI/OpenCode 家族.md)

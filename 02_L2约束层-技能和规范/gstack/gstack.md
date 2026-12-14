@@ -240,4 +240,4 @@ git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.cl
 
 > **更新**: 2026-05-02
 > **状态**: active（已安装）
-> **相关**: [L2_框架对比总览](../L2_框架对比总览.md) | [gstack实战](gstack实战.md) | [选型指南](../../04_场景实战/选型指南.md) | [角色定义](../../03_L3原子层/L2约束技能/角色定义.md)
+> **相关**: [L2_框架对比总览](../L2_框架对比总览.md) | [gstack实战](gstack实战.md) | [实践索引](../../04_场景实战/index.md) | [角色定义](../../03_L3原子层/L2约束技能/角色定义.md)

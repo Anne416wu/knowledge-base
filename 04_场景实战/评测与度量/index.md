@@ -15,14 +15,14 @@ tags:
 
 | 页面 | 说明 |
 |---|---|
-| [CUCCAI 编码模型测评 v2](评测/CUCCAI%20编码模型测评%20v2.md) | 6 个模型、两次 v2 测试、自主完成工程任务 |
-| [CUCCAI 编码模型测评 v4](评测/CUCCAI%20编码模型测评%20v4.md) | v2 饱和后的 v4「The Sprint」口径与官方总榜 |
+| [CUCCAI 编码模型测评 v2](CUCCAI%20编码模型测评%20v2.md) | 6 个模型、两次 v2 测试、自主完成工程任务 |
+| [CUCCAI 编码模型测评 v4](CUCCAI%20编码模型测评%20v4.md) | v2 饱和后的 v4「The Sprint」口径与官方总榜 |
 
 ## 团队度量
 
 | 页面 | 说明 |
 |---|---|
-| [AIGC 代码统计](团队实践/AIGC%20代码统计.md) | 标记人工代码、以 commit 为单位统计 AI 渗透率 |
+| [AIGC 代码统计](AIGC%20代码统计.md) | 标记人工代码、以 commit 为单位统计 AI 渗透率 |
 
 ## 怎么用
 
@@ -32,6 +32,5 @@ tags:
 
 ## 关系
 
-- **产品**：[Pi 家族](../01_L1交互层-agent和工具/CLI+TUI/Pi%20家族.md) · [OpenCode 家族](../01_L1交互层-agent和工具/CLI+TUI/OpenCode%20家族.md)
-- **场景**：[选型指南](选型指南.md) · [Claude Code 模型切换方案对比](Claude%20Code%20模型切换方案对比.md)
-- **实践索引**：[实践索引](index.md)
+- **产品**：[Pi 家族](../../01_L1交互层-agent和工具/CLI+TUI/Pi%20家族.md) · [OpenCode 家族](../../01_L1交互层-agent和工具/CLI+TUI/OpenCode%20家族.md)
+- **相关**：[实践索引](../index.md) · [Claude Code 模型切换方案对比](../工具/Claude%20Code/模型切换方案对比.md)

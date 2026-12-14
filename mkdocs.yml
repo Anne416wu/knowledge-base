@@ -173,31 +173,25 @@ nav:
         - 安全约束（执行保护）: 03_L3原子层/L2约束技能/安全约束（执行保护）.md
     - 实践:
       - 实践索引: 04_场景实战/index.md
-      - 评测与度量: 04_场景实战/评测与度量.md
-      - Pi-OMP:
-        - 使用经验: 04_场景实战/Pi-OMP/使用经验沉淀.md
-        - 工作日志: 04_场景实战/Pi-OMP/工作日志自动化.md
-      - 调度与后台:
-        - macOS 定时任务排查: 04_场景实战/调度与后台/macOS 定时任务排查.md
-        - my-cron: 04_场景实战/调度与后台/my-cron.md
-      - 评测:
-        - CUCCAI v2: 04_场景实战/评测/CUCCAI 编码模型测评 v2.md
-        - CUCCAI v4: 04_场景实战/评测/CUCCAI 编码模型测评 v4.md
-      - 团队实践:
-        - AIGC 代码统计: 04_场景实战/团队实践/AIGC 代码统计.md
-      - AI 闭环:
-        - Vaultwarden 多账号: 04_场景实战/AI 闭环/Vaultwarden/vaultwarden-multi-account-autofill.md
-        - 完整会话附录: 04_场景实战/AI 闭环/Vaultwarden/vaultwarden-multi-account-autofill-appendix.md
+      - Agent 工程:
+        - Agent 项目经理模式: 04_场景实战/Agent 工程/Agent 项目经理模式.md
+      - 工具实践:
+        - OMP 使用经验: 04_场景实战/工具/OMP/使用经验沉淀.md
+        - Claude Code 模型切换: 04_场景实战/工具/Claude Code/模型切换方案对比.md
+      - 评测与度量:
+        - 总览: 04_场景实战/评测与度量/index.md
+        - CUCCAI v2: 04_场景实战/评测与度量/CUCCAI 编码模型测评 v2.md
+        - CUCCAI v4: 04_场景实战/评测与度量/CUCCAI 编码模型测评 v4.md
+        - AIGC 代码统计: 04_场景实战/评测与度量/AIGC 代码统计.md
+      - 自动化:
+        - macOS 定时任务排查: 04_场景实战/自动化/macOS 定时任务排查.md
+        - my-cron: 04_场景实战/自动化/my-cron.md
+        - 工作日志自动化: 04_场景实战/自动化/工作日志自动化.md
+      - 案例:
+        - Vaultwarden 多账号: 04_场景实战/案例/Vaultwarden/vaultwarden-multi-account-autofill.md
+        - 完整会话附录: 04_场景实战/案例/Vaultwarden/vaultwarden-multi-account-autofill-appendix.md
       - 归档:
         - OpenCode 工作日志: 04_场景实战/归档/OpenCode 工作日志.md
-      - 场景:
-        - Agent 项目经理模式: 04_场景实战/Agent 项目经理模式.md
-        - 选型指南: 04_场景实战/选型指南.md
-        - 个人开发者效率流: 04_场景实战/个人开发者效率流.md
-        - 小团队规范引入: 04_场景实战/小团队规范引入.md
-        - 遗留代码改造: 04_场景实战/遗留代码改造.md
-        - 长周期研究任务: 04_场景实战/长周期研究任务.md
-        - Claude Code 模型切换方案对比: 04_场景实战/Claude Code 模型切换方案对比.md
   - Skill 分享:
     - 总览: skills-annewqx/skills-annewqx-index.md
     - 自建 Skill:

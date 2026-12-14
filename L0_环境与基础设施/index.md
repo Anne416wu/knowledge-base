@@ -27,7 +27,7 @@ tags:
 |---|---|---|
 | 终端与 Shell | 渲染性能、scrollback、字体、Shell 集成、通知链路 | [终端工具对比与选型](终端与 Shell/终端工具对比与选型.md) · [Ghostty 配置](终端与 Shell/Ghostty 配置.md) · [字体与 CJK 配置](终端与 Shell/字体与 CJK%20配置.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md) · [zoxide + fzf 目录跳转](终端与 Shell/zoxide-fzf-quick-jump.md) |
 
-> 定时任务与后台自动化已归入实践面：[macOS 定时任务排查](../04_场景实战/调度与后台/macOS%20定时任务排查.md) · [my-cron](../04_场景实战/调度与后台/my-cron.md)。
+> 定时任务与后台自动化已归入实践面：[macOS 定时任务排查](../04_场景实战/自动化/macOS%20定时任务排查.md) · [my-cron](../04_场景实战/自动化/my-cron.md)。
 
 ## 与上层的关系
 
@@ -42,5 +42,5 @@ P 实践面
 ## 关系
 
 - **上层**：[L1 交互层](../01_L1交互层-agent和工具/L1_产品定位矩阵.md)
-- **实践**：[Pi-OMP 工作日志自动化](../04_场景实战/Pi-OMP/工作日志自动化.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md)
+- **实践**：[工作日志自动化](../04_场景实战/自动化/工作日志自动化.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md)
 - **相关**：[知识体系架构](../00-知识体系架构.md)

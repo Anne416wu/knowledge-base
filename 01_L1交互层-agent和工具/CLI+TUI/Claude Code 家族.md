@@ -17,7 +17,7 @@ tags:
 |---|---|---|
 | [Claude Code](Claude%20Code.md) | 产品 | 百万 Token 上下文、自主重构能力 |
 | [使用核心要点](../Claude%20Code%20使用核心要点（从Harness%20Engineering提取）.md) | 方法 | 从 Harness Engineering 提取的日常使用要点 |
-| [模型切换方案对比](../../04_场景实战/Claude%20Code%20模型切换方案对比.md) | 对比 | 不同模型源的切换与选择 |
+| [模型切换方案对比](../../04_场景实战/工具/Claude%20Code/模型切换方案对比.md) | 对比 | 不同模型源的切换与选择 |
 | [个性化配置 Skill](../../skills-annewqx/claude-code-setup-personalized/SKILL.md) | 配置 | 个人 Claude Code 配置流程 |
 | [多模型源切换 Skill](../../skills-annewqx/claude-code-model-switch-guide/SKILL.md) | 配置 | 多模型源快速切换 |
 
@@ -32,4 +32,4 @@ tags:
 - **基础**：[Claude Code](Claude%20Code.md)
 - **框架**：[superpowers](../../02_L2约束层-技能和规范/superpowers.md)
 - **对比**：[Pi 家族](Pi%20家族.md) · [OpenCode 家族](OpenCode%20家族.md)
-- **实践**：[Claude Code 模型切换方案对比](../../04_场景实战/Claude%20Code%20模型切换方案对比.md)
+- **实践**：[Claude Code 模型切换方案对比](../../04_场景实战/工具/Claude%20Code/模型切换方案对比.md)

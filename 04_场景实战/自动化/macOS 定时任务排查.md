@@ -163,4 +163,4 @@ com.example.system-agent     launchd 每 3s          下次=-            状态=
 
 - **上层索引**：[实践索引](../index.md)
 - **延伸**：[my-cron](my-cron.md)
-- **相关实践**：[工作日志自动化](../Pi-OMP/工作日志自动化.md)
+- **相关实践**：[工作日志自动化](工作日志自动化.md)
