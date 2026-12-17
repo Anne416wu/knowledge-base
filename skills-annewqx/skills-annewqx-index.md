@@ -40,9 +40,9 @@ Skill 不是插件，也不是常驻服务。它通常是一份 `SKILL.md`：开
 
     ---
 
-    给领导/同事写中文邮件和微信汇报，直接产出可粘贴的公文版 HTML 与纯文本。
+    给领导/同事写中文邮件和微信汇报，直接产出可粘贴的公文版 HTML，默认不产纯文本。
 
-    [查看用法 →](email-and-report-writing.md)
+    [查看用法 →](email-and-report-writing/SKILL.md)
 
 -   **mkdocs-experience-post**
 
@@ -111,7 +111,7 @@ Skill 不是插件，也不是常驻服务。它通常是一份 `SKILL.md`：开
 | 想按 Pocock 的流程做工程 | [Matt Pocock Skills](../02_L2约束层-技能和规范/Matt%20Pocock%20Skills.md) |
 | 功能开发完，要写 issue 模板 | [writing-issues](../02_L2约束层-技能和规范/Matt%20Pocock%20Skills.md#writing-issues) |
 | 周会前要交项目周报 | [git-weekly-report](git-weekly-report.md) |
-| 给领导写邮件、汇报、请示 | [email-and-report-writing](email-and-report-writing.md) |
+| 给领导写邮件、汇报、请示 | [email-and-report-writing](email-and-report-writing/SKILL.md) |
 | 把一次踩坑沉淀成文章 | [mkdocs-experience-post](mkdocs-experience-post.md) |
 | 想造一个新 Skill | [skill-creator](skill-creator.md) |
 | 不知道有没有现成 Skill | [find-skills](find-skills.md) |
