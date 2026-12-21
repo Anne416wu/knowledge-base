@@ -9,6 +9,8 @@ tags:
 # Skill 分享
 
 > 这里放两类 Skill：我自己写的「自建 Skill」，以及长期在用、值得推荐的「常用 Skill」。每张卡片对应一页说明，讲清使用场景、触发方式、产出和注意事项。
+>
+> 发布目录在 GitHub：[skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx){ target="_blank" rel="noopener" }。带 `SKILL.md` 的子目录可直接安装，单篇 `.md` 是博客说明页。
 
 ---
 
@@ -101,6 +103,19 @@ Skill 不是插件，也不是常驻服务。它通常是一份 `SKILL.md`：开
     [查看用法 →](humanizer-zh.md)
 
 </div>
+
+---
+
+## 已发布 Skill（可安装）
+
+| Skill | 博客说明 | GitHub 源码 | 安装 |
+|---|---|---|---|
+| `email-and-report-writing` | [打开](email-and-report-writing/SKILL.md) | [目录](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx/email-and-report-writing){ target="_blank" rel="noopener" } | `cp -R skills-annewqx/email-and-report-writing ~/.agents/skills/` |
+| `claude-code-setup-personalized` | [打开](claude-code-setup-personalized/SKILL.md) | [目录](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx/claude-code-setup-personalized){ target="_blank" rel="noopener" } | `cp -R skills-annewqx/claude-code-setup-personalized ~/.agents/skills/` |
+
+> `claude-code-model-switch-guide` 是配置脚本方案，不作为 Skill 安装，见 [指南](claude-code-model-switch-guide/SKILL.md)。
+
+> 完整清单和新增流程见 GitHub 目录里的 [README](https://github.com/Anne416wu/knowledge-base/blob/main/skills-annewqx/README.md){ target="_blank" rel="noopener" }。
 
 ---
 

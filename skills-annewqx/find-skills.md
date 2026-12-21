@@ -58,3 +58,5 @@ npx skills add <owner/repo@skill> -g -y
 ## 获取
 
 通过 `npx skills` 使用；Skills 市场：[skills.sh](https://skills.sh/){ target="_blank" rel="noopener" }。本机 Skill 目录：`~/.agents/skills/find-skills/`。
+
+GitHub 页面：[skills-annewqx/find-skills.md](https://github.com/Anne416wu/knowledge-base/blob/main/skills-annewqx/find-skills.md){ target="_blank" rel="noopener" }

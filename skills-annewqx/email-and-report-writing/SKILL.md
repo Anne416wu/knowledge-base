@@ -14,7 +14,7 @@ tags:
 
 > 本页即 Skill 本体（`SKILL.md`）。安装：把本页内容存为
 > `~/.agents/skills/email-and-report-writing/SKILL.md`，新会话即可触发。
-> 源文件：[skills-annewqx/email-and-report-writing/SKILL.md](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx/email-and-report-writing/SKILL.md){ target="_blank" rel="noopener" }
+> 博客说明：[邮件与汇报撰写](https://anne416wu.github.io/knowledge-base/skills/email-and-report-writing/){ target="_blank" rel="noopener" } · GitHub：[skills-annewqx/email-and-report-writing](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx/email-and-report-writing){ target="_blank" rel="noopener" }
 
 # 邮件与汇报撰写
 

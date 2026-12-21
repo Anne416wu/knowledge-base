@@ -70,4 +70,6 @@ tags:
 
 ## 获取
 
-当前为本地自建 Skill，本文是使用说明。核心流程是“扫描仓库 → 过滤提交 → 按模块聚合 → 套输出模板”，可以按这四步复刻；源文件暂未单独发布。
+当前为本地自建 Skill，本文是使用说明。核心流程是“扫描仓库 → 过滤提交 → 按模块聚合 → 套输出模板”，可以按这四步复刻；可安装的 Skill 目录尚未单独发布。
+
+GitHub 页面：[skills-annewqx/git-weekly-report.md](https://github.com/Anne416wu/knowledge-base/blob/main/skills-annewqx/git-weekly-report.md){ target="_blank" rel="noopener" } · 发布目录：[skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx){ target="_blank" rel="noopener" }

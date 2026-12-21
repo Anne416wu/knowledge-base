@@ -16,7 +16,7 @@ tags:
 
 # Claude Code 个性化配置
 
-> GitHub: [skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx){ target="_blank" rel="noopener" }
+> 博客说明：[Claude Code 个性化配置](https://anne416wu.github.io/knowledge-base/skills/claude-code-setup/){ target="_blank" rel="noopener" } · GitHub：[skills-annewqx/claude-code-setup-personalized](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx/claude-code-setup-personalized){ target="_blank" rel="noopener" } · 安装：`cp -R skills-annewqx/claude-code-setup-personalized ~/.agents/skills/`
 
 帮助用户管理 Claude Code 的完整配置，包括 settings.json、statusLine 脚本、终端设置。
 

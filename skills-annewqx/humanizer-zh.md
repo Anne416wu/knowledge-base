@@ -64,3 +64,5 @@ AI 生成的文字经常有一些固定毛病：
 
 - [blader/humanizer](https://github.com/blader/humanizer){ target="_blank" rel="noopener" }
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop){ target="_blank" rel="noopener" }
+
+GitHub 页面：[skills-annewqx/humanizer-zh.md](https://github.com/Anne416wu/knowledge-base/blob/main/skills-annewqx/humanizer-zh.md){ target="_blank" rel="noopener" }

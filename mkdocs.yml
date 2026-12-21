@@ -82,6 +82,7 @@ exclude_docs: |
   docs/
   site/
   .venv/
+  skills-annewqx/README.md
 
 nav:
   - 首页: index.md

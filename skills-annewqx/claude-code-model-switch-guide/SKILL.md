@@ -14,7 +14,9 @@ tags:
 
 # Claude Code 多模型源快速切换方案
 
-> GitHub: [skills-annewqx](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx){ target="_blank" rel="noopener" }
+> 博客说明：[Claude Code 多模型源快速切换方案](https://anne416wu.github.io/knowledge-base/skills/claude-code-model-switch/){ target="_blank" rel="noopener" } · GitHub：[skills-annewqx/claude-code-model-switch-guide](https://github.com/Anne416wu/knowledge-base/tree/main/skills-annewqx/claude-code-model-switch-guide){ target="_blank" rel="noopener" }
+>
+> 这是配置脚本方案，不作为可安装 Skill。
 
 > **注意**：这是一个早期的 zsh 脚本方案，功能上可以被 [cc-switch](https://github.com/ahonn/claude-code-switcher){ target="_blank" rel="noopener" } 等专门的 router 工具替代。如果你需要更完善的模型路由、自动检测、统一配置管理，建议直接使用这些工具。本文档保留作为脚本实现参考。
 
