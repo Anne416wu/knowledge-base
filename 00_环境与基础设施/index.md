@@ -25,9 +25,9 @@ tags:
 
 | 分区 | 解决什么问题 | 入口 |
 |---|---|---|
-| 终端与 Shell | 渲染性能、scrollback、字体、Shell 集成、通知链路 | [终端工具对比与选型](终端与 Shell/终端工具对比与选型.md) · [Ghostty 配置](终端与 Shell/Ghostty 配置.md) · [字体与 CJK 配置](%E7%BB%88%E7%AB%AF%E4%B8%8E%20Shell/%E5%AD%97%E4%BD%93%E4%B8%8E%20CJK%20%E9%85%8D%E7%BD%AE.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md) · [zoxide + fzf 目录跳转](终端与 Shell/zoxide-fzf-quick-jump.md) |
+| 终端与 Shell | 渲染性能、scrollback、字体、Shell 集成、通知链路 | [终端工具对比与选型](终端与 Shell/终端工具对比与选型.md) · [Ghostty 配置](终端与 Shell/Ghostty 配置.md) · [字体与 CJK 配置](终端与 Shell/字体与 CJK 配置.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md) · [zoxide + fzf 目录跳转](终端与 Shell/zoxide-fzf-quick-jump.md) |
 
-> 定时任务与后台自动化已归入实践面：[macOS 定时任务排查](../40_%E5%9C%BA%E6%99%AF%E5%AE%9E%E6%88%98/%E8%87%AA%E5%8A%A8%E5%8C%96/macOS%20%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1%E6%8E%92%E6%9F%A5.md) · [my-cron](../40_场景实战/自动化/my-cron.md)。
+> 定时任务与后台自动化已归入实践面：[macOS 定时任务排查](../40_场景实战/自动化/macOS 定时任务排查.md) · [my-cron](../40_场景实战/自动化/my-cron.md)。
 
 ## 与上层的关系
 
@@ -42,5 +42,5 @@ P 实践面
 ## 关系
 
 - **上层**：[L1 交互层](../10_交互层-Agent 产品与工具/L1_产品定位矩阵.md)
-- **实践**：[工作日志自动汇总](../40_场景实战/案例/工作日志自动汇总.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md)
+- **实践**：[工作日志自动汇总](../40_场景实战/自动化/工作日志自动汇总.md) · [Rex + Bark](终端与 Shell/Rex + Bark.md)
 - **相关**：[知识体系架构](../00-知识体系架构.md)

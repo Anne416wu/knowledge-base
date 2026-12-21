@@ -76,7 +76,7 @@ Skill 不是插件，也不是常驻服务。它通常是一份 `SKILL.md`：开
 
     20 个工程 Skill 的完整指南：安装、全景图、使用流程和模板。
 
-    [查看指南 →](../20_%E7%BA%A6%E6%9D%9F%E5%B1%82-%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8E%E8%A7%84%E8%8C%83/Matt%20Pocock%20Skills.md)
+    [查看指南 →](../20_约束层-工作流与规范/Matt Pocock Skills.md)
 
 -   **skill-creator**
 
@@ -123,8 +123,8 @@ Skill 不是插件，也不是常驻服务。它通常是一份 `SKILL.md`：开
 
 | 你要做什么 | 先用 |
 |---|---|
-| 想按 Pocock 的流程做工程 | [Matt Pocock Skills](../20_%E7%BA%A6%E6%9D%9F%E5%B1%82-%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8E%E8%A7%84%E8%8C%83/Matt%20Pocock%20Skills.md) |
-| 功能开发完，要写 issue 模板 | [writing-issues](../20_%E7%BA%A6%E6%9D%9F%E5%B1%82-%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8E%E8%A7%84%E8%8C%83/Matt%20Pocock%20Skills.md#writing-issues) |
+| 想按 Pocock 的流程做工程 | [Matt Pocock Skills](../20_约束层-工作流与规范/Matt Pocock Skills.md) |
+| 功能开发完，要写 issue 模板 | [writing-issues](../20_约束层-工作流与规范/Matt Pocock Skills.md#writing-issues) |
 | 周会前要交项目周报 | [git-weekly-report](git-weekly-report.md) |
 | 给领导写邮件、汇报、请示 | [email-and-report-writing](email-and-report-writing/SKILL.md) |
 | 把一次踩坑沉淀成文章 | [mkdocs-experience-post](mkdocs-experience-post.md) |

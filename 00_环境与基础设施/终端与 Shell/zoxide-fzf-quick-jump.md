@@ -168,7 +168,7 @@ zoxide add ~/Downloads/project/cloth-minigram-upgrade
 
 ## 关系
 
-- **家族**：[终端](../index.md) · [Ghostty 配置](Ghostty%20%E9%85%8D%E7%BD%AE.md) · [字体与 CJK 配置](%E5%AD%97%E4%BD%93%E4%B8%8E%20CJK%20%E9%85%8D%E7%BD%AE.md)
+- **家族**：[终端](../index.md) · [Ghostty 配置](Ghostty 配置.md) · [字体与 CJK 配置](字体与 CJK 配置.md)
 - **产品**：zoxide 0.9.9、fzf 0.71.0、zsh 5.9（oh-my-zsh）
 - **依赖**：Homebrew；`zi` 与 `**<TAB>` 依赖 fzf
 - **相关实践**：[终端工具对比与选型](终端工具对比与选型.md)（终端模拟器选型，与本文职责不同）

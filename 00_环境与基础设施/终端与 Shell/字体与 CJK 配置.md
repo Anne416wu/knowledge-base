@@ -77,5 +77,5 @@ Ghostty 在 macOS 上默认走系统字体 fallback。冷启动时，fallback �
 ## 关系
 
 - **家族**：[L0 环境与基础设施](../index.md)
-- **终端**：[Ghostty 配置](Ghostty%20%E9%85%8D%E7%BD%AE.md) · [终端工具对比与选型](终端工具对比与选型.md)
-- **上层**：[Pi 家族](../../10_%E4%BA%A4%E4%BA%92%E5%B1%82-Agent%20%E4%BA%A7%E5%93%81%E4%B8%8E%E5%B7%A5%E5%85%B7/CLI%2BTUI/Pi%20%E5%AE%B6%E6%97%8F.md)
+- **终端**：[Ghostty 配置](Ghostty 配置.md) · [终端工具对比与选型](终端工具对比与选型.md)
+- **上层**：[Pi 家族](../../10_交互层-Agent 产品与工具/CLI+TUI/Pi 家族.md)

@@ -28,7 +28,7 @@ L3 原子层  →  不可再分的具体技能单元
 |------|----------|
 | CLI+TUI | Claude Code, Codex CLI, Gemini CLI, OpenCode, Aider, Pi, Kilo, DeepSeek-TUI, Qwen Code, oh-my-opencode |
 | GUI | Cursor, Cline, Trae, Windsurf |
-| 框架型 | Hermes Agent, MetaGPT, OpenHands, CrewAI, Goose, deer-flow |
+| 框架与运行时 | Hermes Agent, MetaGPT, OpenHands, CrewAI, Goose, deer-flow |
 
 ### L2 约束层 — 行为框架
 

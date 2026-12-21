@@ -15,14 +15,14 @@ tags:
 
 | 页面 | 说明 |
 |---|---|
-| [CUCCAI 编码模型测评 v2](CUCCAI%20%E7%BC%96%E7%A0%81%E6%A8%A1%E5%9E%8B%E6%B5%8B%E8%AF%84%20v2.md) | 6 个模型、两次 v2 测试、自主完成工程任务 |
-| [CUCCAI 编码模型测评 v4](CUCCAI%20%E7%BC%96%E7%A0%81%E6%A8%A1%E5%9E%8B%E6%B5%8B%E8%AF%84%20v4.md) | v2 饱和后的 v4「The Sprint」口径与官方总榜 |
+| [CUCCAI 编码模型测评 v2](CUCCAI 编码模型测评 v2.md) | 6 个模型、两次 v2 测试、自主完成工程任务 |
+| [CUCCAI 编码模型测评 v4](CUCCAI 编码模型测评 v4.md) | v2 饱和后的 v4「The Sprint」口径与官方总榜 |
 
 ## 团队度量
 
 | 页面 | 说明 |
 |---|---|
-| [AIGC 代码统计](AIGC%20%E4%BB%A3%E7%A0%81%E7%BB%9F%E8%AE%A1.md) | 标记人工代码、以 commit 为单位统计 AI 渗透率 |
+| [AIGC 代码统计](AIGC 代码统计.md) | 标记人工代码、以 commit 为单位统计 AI 渗透率 |
 
 ## 怎么用
 
@@ -32,5 +32,5 @@ tags:
 
 ## 关系
 
-- **产品**：[Pi 家族](../../10_%E4%BA%A4%E4%BA%92%E5%B1%82-Agent%20%E4%BA%A7%E5%93%81%E4%B8%8E%E5%B7%A5%E5%85%B7/CLI%2BTUI/Pi%20%E5%AE%B6%E6%97%8F.md) · [OpenCode 家族](../../10_%E4%BA%A4%E4%BA%92%E5%B1%82-Agent%20%E4%BA%A7%E5%93%81%E4%B8%8E%E5%B7%A5%E5%85%B7/CLI%2BTUI/OpenCode%20%E5%AE%B6%E6%97%8F.md)
-- **相关**：[实践索引](../index.md) · [Claude Code 模型切换方案对比](../%E5%B7%A5%E5%85%B7/Claude%20Code/%E6%A8%A1%E5%9E%8B%E5%88%87%E6%8D%A2%E6%96%B9%E6%A1%88%E5%AF%B9%E6%AF%94.md)
+- **产品**：[Pi 家族](../../10_交互层-Agent 产品与工具/CLI+TUI/Pi 家族.md) · [OpenCode 家族](../../10_交互层-Agent 产品与工具/CLI+TUI/OpenCode 家族.md)
+- **相关**：[实践索引](../index.md) · [Claude Code 模型切换方案对比](../../10_交互层-Agent 产品与工具/CLI+TUI/Claude Code/模型切换方案对比.md)

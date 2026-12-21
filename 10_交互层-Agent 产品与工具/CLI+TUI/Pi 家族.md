@@ -28,12 +28,12 @@ Pi（极简内核）
 | 页面 | 类型 | 一句话 |
 |---|---|---|
 | [Pi](Pi.md) | 产品 | 4 工具、200 token prompt、25+ hooks 的可编程平台 |
-| [OMP](OMP.md) | 产品 | Pi 生态的工程化发行版 |
-| [OMP 魔法关键字](OMP%20%E9%AD%94%E6%B3%95%E5%85%B3%E9%94%AE%E5%AD%97.md) | 机制 | ultrathink / orchestrate / workflowz 的触发与选型 |
-| [OMP Kimi Footer](OMP%20Kimi%20Footer.md) | 配置 | 在状态栏显示 Kimi Code 剩余配额 |
-| [使用经验沉淀](../../40_场景实战/工具/OMP/使用经验沉淀.md) | 实践 | subagent、memory、advisor、状态栏的长期踩坑 |
-| [工作日志自动汇总](../../40_场景实战/案例/工作日志自动汇总.md) | 实践 | 会话标题 → launchd → 飞书日报 |
-| [Rex + Bark](../../00_%E7%8E%AF%E5%A2%83%E4%B8%8E%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD/%E7%BB%88%E7%AB%AF%E4%B8%8E%20Shell/Rex%20%2B%20Bark.md) | L0 集成 | 电脑端 Rex、手机端 Bark 的通知分工 |
+| [OMP](OMP/OMP.md) | 产品 | Pi 生态的工程化发行版 |
+| [OMP 魔法关键字](OMP/魔法关键字.md) | 机制 | ultrathink / orchestrate / workflowz 的触发与选型 |
+| [OMP Kimi Footer](OMP/Kimi Footer.md) | 配置 | 在状态栏显示 Kimi Code 剩余配额 |
+| [使用经验沉淀](OMP/使用经验沉淀.md) | 实践 | subagent、memory、advisor、状态栏的长期踩坑 |
+| [工作日志自动汇总](../../40_场景实战/自动化/工作日志自动汇总.md) | 实践 | 会话标题 → launchd → 飞书日报 |
+| [Rex + Bark](../../00_环境与基础设施/终端与 Shell/Rex + Bark.md) | L0 集成 | 电脑端 Rex、手机端 Bark 的通知分工 |
 
 ## 怎么读
 
@@ -45,6 +45,6 @@ Pi（极简内核）
 ## 关系
 
 - **基础**：[Pi](Pi.md)
-- **延伸**：[OMP](OMP.md)
-- **对比**：[OpenCode 家族](OpenCode%20%E5%AE%B6%E6%97%8F.md)
+- **延伸**：[OMP](OMP/OMP.md)
+- **对比**：[OpenCode 家族](OpenCode 家族.md)
 - **依赖**：[L0 环境与基础设施](../../00_环境与基础设施/index.md)

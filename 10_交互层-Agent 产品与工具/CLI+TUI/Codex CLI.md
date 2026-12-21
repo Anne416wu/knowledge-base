@@ -118,4 +118,4 @@ codex --approval-mode full-auto "Refactor the database migration scripts"
 
 > **更新**: 2026-05-11
 > **状态**: active
-> **相关**: [CLI+TUI Agent 选型总览](../CLI+TUI Agent 选型总览.md) | [Claude Code](Claude Code.md) | [Gemini CLI](Gemini CLI.md)
+> **相关**: [CLI+TUI Agent 选型总览](../CLI+TUI Agent 选型总览.md) | [Claude Code](Claude Code/Claude Code.md) | [Gemini CLI](Gemini CLI.md)

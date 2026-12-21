@@ -320,5 +320,5 @@ tools: [read, bash, grep, edit, yield]
 ## 关系
 
 - **延伸**：[CUCCAI 编码模型测评 v4](CUCCAI 编码模型测评 v4.md)
-- **相关产品**：[OMP](../../10_交互层-Agent 产品与工具/CLI+TUI/OMP.md)
+- **相关产品**：[OMP](../../10_交互层-Agent 产品与工具/CLI+TUI/OMP/OMP.md)
 - **相关产品**：[OpenCode](../../10_交互层-Agent 产品与工具/CLI+TUI/OpenCode/OpenCode.md)

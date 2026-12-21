@@ -293,5 +293,5 @@ sprint 1–7 只是功能累积，v4 的分数全部来自注入后的发现率�
 ## 关系
 
 - **基础**：[CUCCAI 编码模型测评 v2](CUCCAI 编码模型测评 v2.md)
-- **相关产品**：[OMP](../../10_交互层-Agent 产品与工具/CLI+TUI/OMP.md)
+- **相关产品**：[OMP](../../10_交互层-Agent 产品与工具/CLI+TUI/OMP/OMP.md)
 - **相关产品**：[OpenCode](../../10_交互层-Agent 产品与工具/CLI+TUI/OpenCode/OpenCode.md)

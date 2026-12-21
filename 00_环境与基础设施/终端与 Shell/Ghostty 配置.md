@@ -49,7 +49,7 @@ shell-integration = detect
 - `font-thicken = true`
 - 用 `font-codepoint-map` 把中文码点固定到 `PingFang SC`
 
-完整配置、CJK 码点范围和验证步骤见 [字体与 CJK 配置](%E5%AD%97%E4%BD%93%E4%B8%8E%20CJK%20%E9%85%8D%E7%BD%AE.md)。
+完整配置、CJK 码点范围和验证步骤见 [字体与 CJK 配置](字体与 CJK 配置.md)。
 
 ## 与 Agent 会话相关的取舍
 
@@ -63,4 +63,4 @@ shell-integration = detect
 
 - **家族**：[L0 环境与基础设施](../index.md)
 - **对比**：[终端工具对比与选型](终端工具对比与选型.md)
-- **上层**：[Pi 家族](../../10_%E4%BA%A4%E4%BA%92%E5%B1%82-Agent%20%E4%BA%A7%E5%93%81%E4%B8%8E%E5%B7%A5%E5%85%B7/CLI%2BTUI/Pi%20%E5%AE%B6%E6%97%8F.md) · [OpenCode 家族](../../10_%E4%BA%A4%E4%BA%92%E5%B1%82-Agent%20%E4%BA%A7%E5%93%81%E4%B8%8E%E5%B7%A5%E5%85%B7/CLI%2BTUI/OpenCode%20%E5%AE%B6%E6%97%8F.md)
+- **上层**：[Pi 家族](../../10_交互层-Agent 产品与工具/CLI+TUI/Pi 家族.md) · [OpenCode 家族](../../10_交互层-Agent 产品与工具/CLI+TUI/OpenCode 家族.md)
